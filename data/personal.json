@@ -440,8 +440,30 @@
         },
         "preferred": "brake"
       }
+    },
+    {
+      "id": "p_94819ddd-eae0-4f6a-9018-71edc91dd5bd",
+      "name": "Antonia Castillo",
+      "nick": "Anto",
+      "active": true,
+      "areas": {
+        "muro": true,
+        "airtrail": false
+      },
+      "needsReview": false,
+      "defaultStart": "12:00",
+      "defaultEnd": "20:00",
+      "airtrail": {
+        "skills": {
+          "equip": false,
+          "launch": false,
+          "brake": false,
+          "poles": false
+        },
+        "preferred": ""
+      }
     }
   ],
-  "updatedAt": "2026-11-28T01:27:38.847Z",
+  "updatedAt": "2026-11-29T11:26:59.459Z",
   "updatedBy": "admin"
 }
