@@ -1,13 +1,13 @@
 {
   "sourceRoster": {
     "date": "2026-11-29",
-    "revision": 3,
+    "revision": 4,
     "baseRevision": "624718d927af660db3f2d0811b006297c16f42e2",
-    "importedAt": "2026-11-29T11:33:59.664Z"
+    "importedAt": "2026-11-29T13:31:37.432Z"
   },
   "version": 5,
   "type": "muro",
-  "createdAt": "2026-11-29T11:35:12.602Z",
+  "createdAt": "2026-11-29T13:32:06.918Z",
   "date": "2026-11-29",
   "settings": {
     "first": "10:00",
@@ -33,9 +33,9 @@
       "id": "p_gm82kgv",
       "full": "Benjamín Delgado",
       "nick": "Benjita",
-      "start": "02:00",
+      "start": "10:00",
       "end": "20:30",
-      "startMin": 120,
+      "startMin": 600,
       "endMin": 1230
     },
     {
@@ -52,9 +52,9 @@
       "full": "Domínica Reyes",
       "nick": "Domi",
       "start": "11:00",
-      "end": "19:30",
+      "end": "20:30",
       "startMin": 660,
-      "endMin": 1170
+      "endMin": 1230
     }
   ],
   "modules": [
@@ -167,7 +167,7 @@
       "start": 1140,
       "end": 1190,
       "primary": "p_gm82kgv",
-      "support": null,
+      "support": "p_9d3f966b-1705-4cb8-b9b5-6917053400e0",
       "forced": false
     },
     {
@@ -180,966 +180,6 @@
     }
   ],
   "rows": [
-    {
-      "time": 120,
-      "start": "02:00",
-      "end": "02:05",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 125,
-      "start": "02:05",
-      "end": "02:10",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 130,
-      "start": "02:10",
-      "end": "02:15",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 135,
-      "start": "02:15",
-      "end": "02:20",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 140,
-      "start": "02:20",
-      "end": "02:25",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 145,
-      "start": "02:25",
-      "end": "02:30",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 150,
-      "start": "02:30",
-      "end": "02:35",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 155,
-      "start": "02:35",
-      "end": "02:40",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 160,
-      "start": "02:40",
-      "end": "02:45",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 165,
-      "start": "02:45",
-      "end": "02:50",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 170,
-      "start": "02:50",
-      "end": "02:55",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 175,
-      "start": "02:55",
-      "end": "03:00",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 180,
-      "start": "03:00",
-      "end": "03:05",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 185,
-      "start": "03:05",
-      "end": "03:10",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 190,
-      "start": "03:10",
-      "end": "03:15",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 195,
-      "start": "03:15",
-      "end": "03:20",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 200,
-      "start": "03:20",
-      "end": "03:25",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 205,
-      "start": "03:25",
-      "end": "03:30",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 210,
-      "start": "03:30",
-      "end": "03:35",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 215,
-      "start": "03:35",
-      "end": "03:40",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 220,
-      "start": "03:40",
-      "end": "03:45",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 225,
-      "start": "03:45",
-      "end": "03:50",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 230,
-      "start": "03:50",
-      "end": "03:55",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 235,
-      "start": "03:55",
-      "end": "04:00",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 240,
-      "start": "04:00",
-      "end": "04:05",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 245,
-      "start": "04:05",
-      "end": "04:10",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 250,
-      "start": "04:10",
-      "end": "04:15",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 255,
-      "start": "04:15",
-      "end": "04:20",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 260,
-      "start": "04:20",
-      "end": "04:25",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 265,
-      "start": "04:25",
-      "end": "04:30",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 270,
-      "start": "04:30",
-      "end": "04:35",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 275,
-      "start": "04:35",
-      "end": "04:40",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 280,
-      "start": "04:40",
-      "end": "04:45",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 285,
-      "start": "04:45",
-      "end": "04:50",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 290,
-      "start": "04:50",
-      "end": "04:55",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 295,
-      "start": "04:55",
-      "end": "05:00",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 300,
-      "start": "05:00",
-      "end": "05:05",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 305,
-      "start": "05:05",
-      "end": "05:10",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 310,
-      "start": "05:10",
-      "end": "05:15",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 315,
-      "start": "05:15",
-      "end": "05:20",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 320,
-      "start": "05:20",
-      "end": "05:25",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 325,
-      "start": "05:25",
-      "end": "05:30",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 330,
-      "start": "05:30",
-      "end": "05:35",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 335,
-      "start": "05:35",
-      "end": "05:40",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 340,
-      "start": "05:40",
-      "end": "05:45",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 345,
-      "start": "05:45",
-      "end": "05:50",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 350,
-      "start": "05:50",
-      "end": "05:55",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 355,
-      "start": "05:55",
-      "end": "06:00",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 360,
-      "start": "06:00",
-      "end": "06:05",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 365,
-      "start": "06:05",
-      "end": "06:10",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 370,
-      "start": "06:10",
-      "end": "06:15",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 375,
-      "start": "06:15",
-      "end": "06:20",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 380,
-      "start": "06:20",
-      "end": "06:25",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 385,
-      "start": "06:25",
-      "end": "06:30",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 390,
-      "start": "06:30",
-      "end": "06:35",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 395,
-      "start": "06:35",
-      "end": "06:40",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 400,
-      "start": "06:40",
-      "end": "06:45",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 405,
-      "start": "06:45",
-      "end": "06:50",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 410,
-      "start": "06:50",
-      "end": "06:55",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 415,
-      "start": "06:55",
-      "end": "07:00",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 420,
-      "start": "07:00",
-      "end": "07:05",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 425,
-      "start": "07:05",
-      "end": "07:10",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 430,
-      "start": "07:10",
-      "end": "07:15",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 435,
-      "start": "07:15",
-      "end": "07:20",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 440,
-      "start": "07:20",
-      "end": "07:25",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 445,
-      "start": "07:25",
-      "end": "07:30",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 450,
-      "start": "07:30",
-      "end": "07:35",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 455,
-      "start": "07:35",
-      "end": "07:40",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 460,
-      "start": "07:40",
-      "end": "07:45",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 465,
-      "start": "07:45",
-      "end": "07:50",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 470,
-      "start": "07:50",
-      "end": "07:55",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 475,
-      "start": "07:55",
-      "end": "08:00",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 480,
-      "start": "08:00",
-      "end": "08:05",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 485,
-      "start": "08:05",
-      "end": "08:10",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 490,
-      "start": "08:10",
-      "end": "08:15",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 495,
-      "start": "08:15",
-      "end": "08:20",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 500,
-      "start": "08:20",
-      "end": "08:25",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 505,
-      "start": "08:25",
-      "end": "08:30",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 510,
-      "start": "08:30",
-      "end": "08:35",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 515,
-      "start": "08:35",
-      "end": "08:40",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 520,
-      "start": "08:40",
-      "end": "08:45",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 525,
-      "start": "08:45",
-      "end": "08:50",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 530,
-      "start": "08:50",
-      "end": "08:55",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 535,
-      "start": "08:55",
-      "end": "09:00",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 540,
-      "start": "09:00",
-      "end": "09:05",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 545,
-      "start": "09:05",
-      "end": "09:10",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 550,
-      "start": "09:10",
-      "end": "09:15",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 555,
-      "start": "09:15",
-      "end": "09:20",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 560,
-      "start": "09:20",
-      "end": "09:25",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 565,
-      "start": "09:25",
-      "end": "09:30",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 570,
-      "start": "09:30",
-      "end": "09:35",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 575,
-      "start": "09:35",
-      "end": "09:40",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 580,
-      "start": "09:40",
-      "end": "09:45",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 585,
-      "start": "09:45",
-      "end": "09:50",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 590,
-      "start": "09:50",
-      "end": "09:55",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
-    {
-      "time": 595,
-      "start": "09:55",
-      "end": "10:00",
-      "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
-      }
-    },
     {
       "time": 600,
       "start": "10:00",
@@ -2655,7 +1695,10 @@
           "module": 14
         },
         "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
+        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
+          "code": "AP",
+          "module": 14
+        }
       }
     },
     {
@@ -2668,7 +1711,10 @@
           "module": 14
         },
         "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
+        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
+          "code": "AP",
+          "module": 14
+        }
       }
     },
     {
@@ -2681,7 +1727,10 @@
           "module": 14
         },
         "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
+        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
+          "code": "AP",
+          "module": 14
+        }
       }
     },
     {
@@ -2694,7 +1743,10 @@
           "module": 14
         },
         "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
+        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
+          "code": "AP",
+          "module": 14
+        }
       }
     },
     {
@@ -2707,7 +1759,10 @@
           "module": 14
         },
         "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
+        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
+          "code": "AP",
+          "module": 14
+        }
       }
     },
     {
@@ -2802,6 +1857,6 @@
   "publication": {
     "type": "muro",
     "date": "2026-11-29",
-    "publishedAt": "2026-11-29T11:36:38.044Z"
+    "publishedAt": "2026-11-29T13:32:20.229Z"
   }
 }
