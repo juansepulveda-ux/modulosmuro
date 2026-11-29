@@ -1,0 +1,55 @@
+RESERVAS Y COBROS · PRODUCTOS Y COLUMNAS CONFIGURABLES
+
+INSTALACIÓN
+Esta actualización se aplica sobre la versión que ya tiene el aviso de pago y los colores de módulos. Si aún no los instalaste, sube primero actualizacion_aviso_pago_clientes.zip y después actualizacion_colores_modulos.zip.
+1. Descomprime este ZIP.
+2. En la raíz del repositorio modulosmuro, usa Add file / Upload files.
+3. Sube reservas.html, configuracion.html y las carpetas assets, lib y api conservando sus rutas. Reemplaza solo los archivos incluidos; no borres las carpetas ni los demás archivos.
+4. Confirma el cambio y espera que Vercel termine el despliegue.
+5. Recarga las páginas del equipo (Ctrl+F5 si siguen mostrando la versión anterior).
+Aparecerá “Reservas / cobros” en el menú. La dirección nueva es /reservas.html. Se usa esa ruta para no reemplazar tu archivo vercel.json ni tocar el enrutamiento existente.
+No es necesario cambiar variables de entorno, instalar dependencias o crear una base nueva. No agrega funciones Serverless: utiliza api/inscripciones.js y api/configuracion.js existentes.
+
+USO DIARIO
+1. Entra a Reservas / cobros y selecciona el día de la actividad.
+2. Busca por nombre, RUT tal como está registrado o número de reserva. La tabla se ordena por la hora inicial de reserva, de más antigua a más reciente; puedes invertir el orden.
+3. Los colores distinguen pendiente, pago parcial, pagada y anulada. El filtro “Pendientes de pago” incluye pagos parciales.
+4. Abre Ver detalle. Arriba aparecen los datos del adulto/apoderado y las referencias de reserva. Debajo aparecen los productos para ingresar en el otro sistema, sus códigos, cantidades, precios unitarios y total pendiente.
+5. Registra y cobra esos productos en el sistema externo de venta. Esta aplicación NO se conecta al sistema externo ni cobra tarjetas o dinero.
+6. Como vendedor o administrador, ingresa opcionalmente la boleta/referencia, confirma que ya recibiste el pago y pulsa Marcar como pagado. Se actualizan juntas todas las inscripciones pendientes incluidas y se guarda el detalle del cobro.
+7. Recepción puede abrir esta tabla y consultar el detalle. Se conservan los permisos actuales: solo vendedor y administrador confirman pagos; el check-in sigue en su página habitual.
+La página consulta cambios cada 30 segundos mientras está visible. Si la reserva cambia mientras tienes el detalle abierto, pide abrirlo nuevamente antes de confirmar. Si el catálogo o las reservas cambiaron antes de guardar, el servidor rechaza la confirmación para que revises el importe.
+
+CÓMO SE AGRUPA
+Una fila por familia/cuenta y día. Si hay varias referencias de reserva, se muestran todas.
+Los packs se calculan por participante y día aunque sus módulos tengan horarios distintos. Nunca se mezclan actividades de personas distintas. Se usan las combinaciones activas que cubren exactamente las actividades pendientes, seleccionando el menor total disponible en el catálogo. Las visitas repetidas cuentan por separado.
+Las actividades pagadas o anuladas quedan fuera del importe pendiente. Si una persona ya pagó un producto y luego reserva otra actividad, no se aplica un descuento retroactivo: la nueva actividad se cotiza aparte. Los ajustes o descuentos en el sistema externo requieren conciliación manual y no están automatizados aquí.
+Las inscripciones manuales sin identificador familiar/persona se muestran separadas. No se vinculan por coincidencias de nombres ni se inventan datos del apoderado. Las declaraciones sin reserva no se incluyen.
+
+PRODUCTOS INICIALES
+#63 MEM   Muro                         $18.900
+#64 MEA   Airtrail                     $16.900
+#65 MET   Tirolesa                     $15.900
+#66 MEMA  Muro + Airtrail              $22.400
+#67 MEMT  Muro + Tirolesa              $22.400
+#68 MEMAT Muro + Airtrail + Tirolesa   $26.900
+#69 MEAT  Airtrail + Tirolesa          $22.400
+Ejemplo: dos niños con las tres actividades = 2 x #68 MEMAT = $53.800.
+Ejemplo: un niño con Muro y otro con Airtrail = #63 + #64 = $35.800; no es un pack de dos actividades para una sola persona.
+
+CONFIGURACIÓN DEL ADMINISTRADOR
+En Configuración encontrarás:
+- Columnas de Reservas y cobros: mostrar/ocultar hora, número de reserva, adulto/apoderado, participantes, estado, total, por cobrar, productos pendientes, cantidad de productos pendientes, teléfono, correo y check-in. Hay que dejar al menos una columna; Ver detalle siempre está disponible. La selección es común para todo el equipo.
+- Productos del sistema de venta: agregar, editar, desactivar o quitar productos. Cada uno tiene número, código, nombre, precio en pesos y actividades incluidas. Mantén un solo producto activo por combinación, sin repetir códigos ni números. Guarda con Guardar configuración.
+Si falta un producto o una combinación de productos que cubra las actividades, se muestra “Por revisar” y se bloquea la confirmación desde esta tabla. No se entrega un total parcial como si fuera completo.
+Los precios ya confirmados desde la tabla se guardan en su historial y no se recalculan al editar el catálogo.
+
+REGISTROS ANTERIORES Y TOTALES
+Los pagos antiguos que solo tenían marcado “pagado” mantienen ese estado. Si no existe un importe histórico, Total dice “Sin importe histórico”. No se inventa cuánto se cobró. En el detalle existe una referencia explícitamente etiquetada con el catálogo actual.
+Los pagos antiguos sin estado registrado muestran una alerta para verificar con el cliente antes de cobrar.
+Los registros de pago creados desde la tabla conservan cantidades, códigos, precios, total, fecha, usuario y referencia externa. Si después se cancela o cambia una inscripción, el historial sigue visible y advierte que hubo cambios; no acredita una devolución.
+
+DATOS Y VALIDACIÓN
+No borra la base, módulos, dotación, participantes, declaraciones ni configuración existente. No incluye data/, archivos de pruebas, credenciales ni el servidor de demostración. Los valores nuevos se incorporan por defecto al leer; no requiere migración ni reinicio.
+Las reglas existentes de anulación de reservas impagas siguen funcionando conforme a tu configuración.
+64 pruebas automatizadas aprobadas, incluyendo combinaciones, cantidades, separación de participantes, pagos previos, catálogo incompleto, permisos, confirmaciones simultáneas y columnas. Se verificó visualmente la tabla, el detalle, un pago ficticio y el cambio de columnas. No se accedió ni se modificó producción.
