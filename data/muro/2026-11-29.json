@@ -3,11 +3,11 @@
     "date": "2026-11-29",
     "revision": 4,
     "baseRevision": "624718d927af660db3f2d0811b006297c16f42e2",
-    "importedAt": "2026-11-29T13:31:37.432Z"
+    "importedAt": "2026-11-29T13:32:59.959Z"
   },
   "version": 5,
   "type": "muro",
-  "createdAt": "2026-11-29T13:32:06.918Z",
+  "createdAt": "2026-11-29T13:33:54.270Z",
   "date": "2026-11-29",
   "settings": {
     "first": "10:00",
@@ -33,9 +33,9 @@
       "id": "p_gm82kgv",
       "full": "Benjamín Delgado",
       "nick": "Benjita",
-      "start": "10:00",
+      "start": "14:00",
       "end": "20:30",
-      "startMin": 600,
+      "startMin": 840,
       "endMin": 1230
     },
     {
@@ -62,8 +62,8 @@
       "id": 1,
       "start": 600,
       "end": 650,
-      "primary": "p_gm82kgv",
-      "support": "p_7z8p7g1d",
+      "primary": "p_7z8p7g1d",
+      "support": null,
       "forced": false
     },
     {
@@ -71,15 +71,15 @@
       "start": 660,
       "end": 710,
       "primary": "p_9d3f966b-1705-4cb8-b9b5-6917053400e0",
-      "support": "p_gm82kgv",
+      "support": "p_7z8p7g1d",
       "forced": false
     },
     {
       "id": 3,
       "start": 720,
       "end": 770,
-      "primary": "p_7z8p7g1d",
-      "support": "p_9d3f966b-1705-4cb8-b9b5-6917053400e0",
+      "primary": "p_9d3f966b-1705-4cb8-b9b5-6917053400e0",
+      "support": "p_7z8p7g1d",
       "forced": false
     },
     {
@@ -102,8 +102,8 @@
       "id": 6,
       "start": 900,
       "end": 950,
-      "primary": "p_9d3f966b-1705-4cb8-b9b5-6917053400e0",
-      "support": "p_gm82kgv",
+      "primary": "p_gm82kgv",
+      "support": "p_9d3f966b-1705-4cb8-b9b5-6917053400e0",
       "forced": false
     },
     {
@@ -150,8 +150,8 @@
       "id": 12,
       "start": 1080,
       "end": 1130,
-      "primary": "p_9d3f966b-1705-4cb8-b9b5-6917053400e0",
-      "support": "p_gm82kgv",
+      "primary": "p_gm82kgv",
+      "support": "p_9d3f966b-1705-4cb8-b9b5-6917053400e0",
       "forced": false
     },
     {
@@ -166,8 +166,8 @@
       "id": 14,
       "start": 1140,
       "end": 1190,
-      "primary": "p_gm82kgv",
-      "support": "p_9d3f966b-1705-4cb8-b9b5-6917053400e0",
+      "primary": "p_9d3f966b-1705-4cb8-b9b5-6917053400e0",
+      "support": "p_gm82kgv",
       "forced": false
     },
     {
@@ -185,11 +185,11 @@
       "start": "10:00",
       "end": "10:05",
       "assignments": {
-        "p_gm82kgv": {
+        "p_gm82kgv": null,
+        "p_7z8p7g1d": {
           "code": "REC",
           "module": 1
         },
-        "p_7z8p7g1d": null,
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
       }
     },
@@ -198,11 +198,11 @@
       "start": "10:05",
       "end": "10:10",
       "assignments": {
-        "p_gm82kgv": {
+        "p_gm82kgv": null,
+        "p_7z8p7g1d": {
           "code": "B",
           "module": 1
         },
-        "p_7z8p7g1d": null,
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
       }
     },
@@ -211,11 +211,11 @@
       "start": "10:10",
       "end": "10:15",
       "assignments": {
-        "p_gm82kgv": {
+        "p_gm82kgv": null,
+        "p_7z8p7g1d": {
           "code": "B",
           "module": 1
         },
-        "p_7z8p7g1d": null,
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
       }
     },
@@ -224,11 +224,11 @@
       "start": "10:15",
       "end": "10:20",
       "assignments": {
-        "p_gm82kgv": {
+        "p_gm82kgv": null,
+        "p_7z8p7g1d": {
           "code": "B",
           "module": 1
         },
-        "p_7z8p7g1d": null,
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
       }
     },
@@ -237,11 +237,11 @@
       "start": "10:20",
       "end": "10:25",
       "assignments": {
-        "p_gm82kgv": {
+        "p_gm82kgv": null,
+        "p_7z8p7g1d": {
           "code": "B",
           "module": 1
         },
-        "p_7z8p7g1d": null,
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
       }
     },
@@ -250,12 +250,9 @@
       "start": "10:25",
       "end": "10:30",
       "assignments": {
-        "p_gm82kgv": {
-          "code": "R",
-          "module": 1
-        },
+        "p_gm82kgv": null,
         "p_7z8p7g1d": {
-          "code": "AP",
+          "code": "R",
           "module": 1
         },
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
@@ -266,12 +263,9 @@
       "start": "10:30",
       "end": "10:35",
       "assignments": {
-        "p_gm82kgv": {
-          "code": "R",
-          "module": 1
-        },
+        "p_gm82kgv": null,
         "p_7z8p7g1d": {
-          "code": "AP",
+          "code": "R",
           "module": 1
         },
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
@@ -282,12 +276,9 @@
       "start": "10:35",
       "end": "10:40",
       "assignments": {
-        "p_gm82kgv": {
-          "code": "R",
-          "module": 1
-        },
+        "p_gm82kgv": null,
         "p_7z8p7g1d": {
-          "code": "AP",
+          "code": "R",
           "module": 1
         },
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
@@ -298,12 +289,9 @@
       "start": "10:40",
       "end": "10:45",
       "assignments": {
-        "p_gm82kgv": {
-          "code": "R",
-          "module": 1
-        },
+        "p_gm82kgv": null,
         "p_7z8p7g1d": {
-          "code": "AP",
+          "code": "R",
           "module": 1
         },
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
@@ -314,12 +302,9 @@
       "start": "10:45",
       "end": "10:50",
       "assignments": {
-        "p_gm82kgv": {
-          "code": "D",
-          "module": 1
-        },
+        "p_gm82kgv": null,
         "p_7z8p7g1d": {
-          "code": "AP",
+          "code": "D",
           "module": 1
         },
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
@@ -415,11 +400,11 @@
       "start": "11:25",
       "end": "11:30",
       "assignments": {
-        "p_gm82kgv": {
+        "p_gm82kgv": null,
+        "p_7z8p7g1d": {
           "code": "AP",
           "module": 2
         },
-        "p_7z8p7g1d": null,
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
           "code": "R",
           "module": 2
@@ -431,11 +416,11 @@
       "start": "11:30",
       "end": "11:35",
       "assignments": {
-        "p_gm82kgv": {
+        "p_gm82kgv": null,
+        "p_7z8p7g1d": {
           "code": "AP",
           "module": 2
         },
-        "p_7z8p7g1d": null,
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
           "code": "R",
           "module": 2
@@ -447,11 +432,11 @@
       "start": "11:35",
       "end": "11:40",
       "assignments": {
-        "p_gm82kgv": {
+        "p_gm82kgv": null,
+        "p_7z8p7g1d": {
           "code": "AP",
           "module": 2
         },
-        "p_7z8p7g1d": null,
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
           "code": "R",
           "module": 2
@@ -463,11 +448,11 @@
       "start": "11:40",
       "end": "11:45",
       "assignments": {
-        "p_gm82kgv": {
+        "p_gm82kgv": null,
+        "p_7z8p7g1d": {
           "code": "AP",
           "module": 2
         },
-        "p_7z8p7g1d": null,
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
           "code": "R",
           "module": 2
@@ -479,11 +464,11 @@
       "start": "11:45",
       "end": "11:50",
       "assignments": {
-        "p_gm82kgv": {
+        "p_gm82kgv": null,
+        "p_7z8p7g1d": {
           "code": "AP",
           "module": 2
         },
-        "p_7z8p7g1d": null,
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
           "code": "D",
           "module": 2
@@ -516,11 +501,11 @@
       "end": "12:05",
       "assignments": {
         "p_gm82kgv": null,
-        "p_7z8p7g1d": {
+        "p_7z8p7g1d": null,
+        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
           "code": "REC",
           "module": 3
-        },
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
+        }
       }
     },
     {
@@ -529,11 +514,11 @@
       "end": "12:10",
       "assignments": {
         "p_gm82kgv": null,
-        "p_7z8p7g1d": {
+        "p_7z8p7g1d": null,
+        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
           "code": "B",
           "module": 3
-        },
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
+        }
       }
     },
     {
@@ -542,11 +527,11 @@
       "end": "12:15",
       "assignments": {
         "p_gm82kgv": null,
-        "p_7z8p7g1d": {
+        "p_7z8p7g1d": null,
+        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
           "code": "B",
           "module": 3
-        },
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
+        }
       }
     },
     {
@@ -555,11 +540,11 @@
       "end": "12:20",
       "assignments": {
         "p_gm82kgv": null,
-        "p_7z8p7g1d": {
+        "p_7z8p7g1d": null,
+        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
           "code": "B",
           "module": 3
-        },
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
+        }
       }
     },
     {
@@ -568,11 +553,11 @@
       "end": "12:25",
       "assignments": {
         "p_gm82kgv": null,
-        "p_7z8p7g1d": {
+        "p_7z8p7g1d": null,
+        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
           "code": "B",
           "module": 3
-        },
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
+        }
       }
     },
     {
@@ -582,11 +567,11 @@
       "assignments": {
         "p_gm82kgv": null,
         "p_7z8p7g1d": {
-          "code": "R",
+          "code": "AP",
           "module": 3
         },
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
-          "code": "AP",
+          "code": "R",
           "module": 3
         }
       }
@@ -598,11 +583,11 @@
       "assignments": {
         "p_gm82kgv": null,
         "p_7z8p7g1d": {
-          "code": "R",
+          "code": "AP",
           "module": 3
         },
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
-          "code": "AP",
+          "code": "R",
           "module": 3
         }
       }
@@ -614,11 +599,11 @@
       "assignments": {
         "p_gm82kgv": null,
         "p_7z8p7g1d": {
-          "code": "R",
+          "code": "AP",
           "module": 3
         },
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
-          "code": "AP",
+          "code": "R",
           "module": 3
         }
       }
@@ -630,11 +615,11 @@
       "assignments": {
         "p_gm82kgv": null,
         "p_7z8p7g1d": {
-          "code": "R",
+          "code": "AP",
           "module": 3
         },
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
-          "code": "AP",
+          "code": "R",
           "module": 3
         }
       }
@@ -646,11 +631,11 @@
       "assignments": {
         "p_gm82kgv": null,
         "p_7z8p7g1d": {
-          "code": "D",
+          "code": "AP",
           "module": 3
         },
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
-          "code": "AP",
+          "code": "D",
           "module": 3
         }
       }
@@ -965,12 +950,12 @@
       "start": "15:00",
       "end": "15:05",
       "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
+        "p_gm82kgv": {
           "code": "REC",
           "module": 6
-        }
+        },
+        "p_7z8p7g1d": null,
+        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
       }
     },
     {
@@ -978,12 +963,12 @@
       "start": "15:05",
       "end": "15:10",
       "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
+        "p_gm82kgv": {
           "code": "B",
           "module": 6
-        }
+        },
+        "p_7z8p7g1d": null,
+        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
       }
     },
     {
@@ -991,12 +976,12 @@
       "start": "15:10",
       "end": "15:15",
       "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
+        "p_gm82kgv": {
           "code": "B",
           "module": 6
-        }
+        },
+        "p_7z8p7g1d": null,
+        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
       }
     },
     {
@@ -1004,12 +989,12 @@
       "start": "15:15",
       "end": "15:20",
       "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
+        "p_gm82kgv": {
           "code": "B",
           "module": 6
-        }
+        },
+        "p_7z8p7g1d": null,
+        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
       }
     },
     {
@@ -1017,12 +1002,12 @@
       "start": "15:20",
       "end": "15:25",
       "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
+        "p_gm82kgv": {
           "code": "B",
           "module": 6
-        }
+        },
+        "p_7z8p7g1d": null,
+        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
       }
     },
     {
@@ -1031,12 +1016,12 @@
       "end": "15:30",
       "assignments": {
         "p_gm82kgv": {
-          "code": "AP",
+          "code": "R",
           "module": 6
         },
         "p_7z8p7g1d": null,
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
-          "code": "R",
+          "code": "AP",
           "module": 6
         }
       }
@@ -1047,12 +1032,12 @@
       "end": "15:35",
       "assignments": {
         "p_gm82kgv": {
-          "code": "AP",
+          "code": "R",
           "module": 6
         },
         "p_7z8p7g1d": null,
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
-          "code": "R",
+          "code": "AP",
           "module": 6
         }
       }
@@ -1063,12 +1048,12 @@
       "end": "15:40",
       "assignments": {
         "p_gm82kgv": {
-          "code": "AP",
+          "code": "R",
           "module": 6
         },
         "p_7z8p7g1d": null,
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
-          "code": "R",
+          "code": "AP",
           "module": 6
         }
       }
@@ -1079,12 +1064,12 @@
       "end": "15:45",
       "assignments": {
         "p_gm82kgv": {
-          "code": "AP",
+          "code": "R",
           "module": 6
         },
         "p_7z8p7g1d": null,
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
-          "code": "R",
+          "code": "AP",
           "module": 6
         }
       }
@@ -1095,12 +1080,12 @@
       "end": "15:50",
       "assignments": {
         "p_gm82kgv": {
-          "code": "AP",
+          "code": "D",
           "module": 6
         },
         "p_7z8p7g1d": null,
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
-          "code": "D",
+          "code": "AP",
           "module": 6
         }
       }
@@ -1460,12 +1445,12 @@
       "start": "18:00",
       "end": "18:05",
       "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
+        "p_gm82kgv": {
           "code": "REC",
           "module": 12
-        }
+        },
+        "p_7z8p7g1d": null,
+        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
       }
     },
     {
@@ -1473,12 +1458,12 @@
       "start": "18:05",
       "end": "18:10",
       "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
+        "p_gm82kgv": {
           "code": "B",
           "module": 12
-        }
+        },
+        "p_7z8p7g1d": null,
+        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
       }
     },
     {
@@ -1486,12 +1471,12 @@
       "start": "18:10",
       "end": "18:15",
       "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
+        "p_gm82kgv": {
           "code": "B",
           "module": 12
-        }
+        },
+        "p_7z8p7g1d": null,
+        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
       }
     },
     {
@@ -1499,12 +1484,12 @@
       "start": "18:15",
       "end": "18:20",
       "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
+        "p_gm82kgv": {
           "code": "B",
           "module": 12
-        }
+        },
+        "p_7z8p7g1d": null,
+        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
       }
     },
     {
@@ -1512,12 +1497,12 @@
       "start": "18:20",
       "end": "18:25",
       "assignments": {
-        "p_gm82kgv": null,
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
+        "p_gm82kgv": {
           "code": "B",
           "module": 12
-        }
+        },
+        "p_7z8p7g1d": null,
+        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
       }
     },
     {
@@ -1526,12 +1511,12 @@
       "end": "18:30",
       "assignments": {
         "p_gm82kgv": {
-          "code": "AP",
+          "code": "R",
           "module": 12
         },
         "p_7z8p7g1d": null,
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
-          "code": "R",
+          "code": "AP",
           "module": 12
         }
       }
@@ -1542,12 +1527,12 @@
       "end": "18:35",
       "assignments": {
         "p_gm82kgv": {
-          "code": "AP",
+          "code": "R",
           "module": 12
         },
         "p_7z8p7g1d": null,
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
-          "code": "R",
+          "code": "AP",
           "module": 12
         }
       }
@@ -1558,12 +1543,12 @@
       "end": "18:40",
       "assignments": {
         "p_gm82kgv": {
-          "code": "AP",
+          "code": "R",
           "module": 12
         },
         "p_7z8p7g1d": null,
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
-          "code": "R",
+          "code": "AP",
           "module": 12
         }
       }
@@ -1574,12 +1559,12 @@
       "end": "18:45",
       "assignments": {
         "p_gm82kgv": {
-          "code": "AP",
+          "code": "R",
           "module": 12
         },
         "p_7z8p7g1d": null,
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
-          "code": "R",
+          "code": "AP",
           "module": 12
         }
       }
@@ -1590,12 +1575,12 @@
       "end": "18:50",
       "assignments": {
         "p_gm82kgv": {
-          "code": "AP",
+          "code": "D",
           "module": 12
         },
         "p_7z8p7g1d": null,
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
-          "code": "D",
+          "code": "AP",
           "module": 12
         }
       }
@@ -1625,12 +1610,12 @@
       "start": "19:00",
       "end": "19:05",
       "assignments": {
-        "p_gm82kgv": {
+        "p_gm82kgv": null,
+        "p_7z8p7g1d": null,
+        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
           "code": "REC",
           "module": 14
-        },
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
+        }
       }
     },
     {
@@ -1638,12 +1623,12 @@
       "start": "19:05",
       "end": "19:10",
       "assignments": {
-        "p_gm82kgv": {
+        "p_gm82kgv": null,
+        "p_7z8p7g1d": null,
+        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
           "code": "B",
           "module": 14
-        },
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
+        }
       }
     },
     {
@@ -1651,12 +1636,12 @@
       "start": "19:10",
       "end": "19:15",
       "assignments": {
-        "p_gm82kgv": {
+        "p_gm82kgv": null,
+        "p_7z8p7g1d": null,
+        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
           "code": "B",
           "module": 14
-        },
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
+        }
       }
     },
     {
@@ -1664,12 +1649,12 @@
       "start": "19:15",
       "end": "19:20",
       "assignments": {
-        "p_gm82kgv": {
+        "p_gm82kgv": null,
+        "p_7z8p7g1d": null,
+        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
           "code": "B",
           "module": 14
-        },
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
+        }
       }
     },
     {
@@ -1677,12 +1662,12 @@
       "start": "19:20",
       "end": "19:25",
       "assignments": {
-        "p_gm82kgv": {
+        "p_gm82kgv": null,
+        "p_7z8p7g1d": null,
+        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
           "code": "B",
           "module": 14
-        },
-        "p_7z8p7g1d": null,
-        "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": null
+        }
       }
     },
     {
@@ -1691,12 +1676,12 @@
       "end": "19:30",
       "assignments": {
         "p_gm82kgv": {
-          "code": "R",
+          "code": "AP",
           "module": 14
         },
         "p_7z8p7g1d": null,
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
-          "code": "AP",
+          "code": "R",
           "module": 14
         }
       }
@@ -1707,12 +1692,12 @@
       "end": "19:35",
       "assignments": {
         "p_gm82kgv": {
-          "code": "R",
+          "code": "AP",
           "module": 14
         },
         "p_7z8p7g1d": null,
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
-          "code": "AP",
+          "code": "R",
           "module": 14
         }
       }
@@ -1723,12 +1708,12 @@
       "end": "19:40",
       "assignments": {
         "p_gm82kgv": {
-          "code": "R",
+          "code": "AP",
           "module": 14
         },
         "p_7z8p7g1d": null,
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
-          "code": "AP",
+          "code": "R",
           "module": 14
         }
       }
@@ -1739,12 +1724,12 @@
       "end": "19:45",
       "assignments": {
         "p_gm82kgv": {
-          "code": "R",
+          "code": "AP",
           "module": 14
         },
         "p_7z8p7g1d": null,
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
-          "code": "AP",
+          "code": "R",
           "module": 14
         }
       }
@@ -1755,12 +1740,12 @@
       "end": "19:50",
       "assignments": {
         "p_gm82kgv": {
-          "code": "D",
+          "code": "AP",
           "module": 14
         },
         "p_7z8p7g1d": null,
         "p_9d3f966b-1705-4cb8-b9b5-6917053400e0": {
-          "code": "AP",
+          "code": "D",
           "module": 14
         }
       }
@@ -1857,6 +1842,6 @@
   "publication": {
     "type": "muro",
     "date": "2026-11-29",
-    "publishedAt": "2026-11-29T13:32:20.229Z"
+    "publishedAt": "2026-11-29T13:33:58.932Z"
   }
 }
