@@ -1,29 +1,45 @@
-CORRECCIÓN: DETALLE DE PRODUCTOS PAGADOS
+CLIENTES Y DECLARACIONES — ACTUALIZACIÓN
 29 noviembre 2026
 
-REQUISITO
-Tener instalada la actualización anterior actualizacion_reservas_cobros_productos.zip.
-
 INSTALACIÓN
-1. Descomprime este ZIP.
-2. Sube las carpetas assets y lib a la raíz del repositorio GitHub, conservando sus rutas y reemplazando estos tres archivos:
-   assets/reservas.js
-   lib/sales.js
-   lib/sales-options.js
+Esta actualización se aplica sobre tu repositorio actual, con las actualizaciones de Reservas y cobros instaladas.
+1. Descomprime el ZIP.
+2. Sube familias.html y las carpetas assets, api y lib a la raíz del repositorio de GitHub, conservando las rutas. Reemplaza únicamente los archivos incluidos. No borres otras carpetas.
 3. Confirma los cambios y espera que Vercel termine el despliegue.
-4. Abre Reservas y cobros y recarga con Ctrl+F5.
-No reemplaces el repositorio completo ni borres otras carpetas.
+4. Recarga con Ctrl+F5. Con usuario administrador o vendedor, abre el menú «Clientes y declaraciones».
+También puedes entrar a /familias.html después de iniciar sesión. La extensión .html permite usar la página sin cambiar vercel.json.
+No hay nuevas variables de entorno ni nuevas funciones Serverless.
 
-QUÉ CAMBIA
-Los productos pagados permanecen visibles con su código, cantidad, precio unitario y subtotal. El saldo pendiente se muestra por separado y es $0 cuando todo está pagado. Las columnas de productos y cantidad consideran pagados y pendientes; se conserva la selección de columnas configurada.
+USO PARA LA VENDEDORA
+- Escribe el RUT completo del apoderado, con o sin puntos y guion, y pulsa Buscar.
+- También puedes buscar por nombre del adulto o de un menor en la ficha actual. Los acentos no afectan la búsqueda.
+- Pulsa Ver todas las familias para recorrer los perfiles registrados.
+- Abre Ver ficha: aparecen datos de contacto del adulto, nacimiento, menores actuales y edades.
+- En Historial de declaraciones, comprueba la fecha y los nombres incluidos en cada firma. Una declaración firmada hoy lleva una etiqueta según la fecha de Chile.
+- Pulsa Ver declaración firmada para abrir el documento original, su firma y el botón Imprimir / guardar como PDF.
+- Más abajo aparecen las reservas vinculadas a la familia: día, hora, actividades, estado de pago y check-in. Se distinguen anuladas y archivadas.
 
-PAGOS ANTERIORES
-Cuando existe detalle guardado al confirmar el pago, se conservan sus precios originales.
-Cuando solo existe la marca de pagado, se reconstruye el detalle desde las actividades del participante y se muestra su valor según el catálogo actual, identificado como reconstruido. Ese valor puede diferir del cobro histórico por descuentos o cambios de precio.
-La reconstrucción es de lectura: no modifica la base de datos ni inventa comprobantes históricos.
+QUÉ INCLUYE
+Perfiles y declaraciones existentes, incluso sin reservas. No exige que la familia vuelva a registrarse o a firmar.
+Los menores actuales se distinguen de los incluidos en cada firma anterior. Un menor agregado después no aparece como incluido en firmas anteriores.
+Las firmas y reservas se relacionan por el identificador familiar guardado, no por coincidencia de nombre. Una inscripción manual sin ese vínculo no se agrega automáticamente a la familia.
 
-DATOS EXISTENTES
-No elimina ni modifica clientes, módulos, dotación, inscripciones, pagos ni check-in. No requiere migración, nuevas variables ni cambios en vercel.json.
+CARGA DE HISTORIALES
+La búsqueda por RUT es directa. El listado por nombre y los historiales se consultan progresivamente en páginas, mostrando los resultados encontrados.
+Mientras indique carga parcial, todavía pueden faltar resultados. Puedes detener y continuar. Si hay un error de conexión, usa Continuar; cerrar la ficha detiene su recorrido.
+Las declaraciones se ordenan por firma más reciente; las reservas por día más reciente. Las familias se ordenan por última actualización entre los resultados cargados.
+
+ACCESO Y DATOS
+Página interna solo para administrador y vendedor. El perfil de check-in no recibe acceso al directorio. Se mantiene el acceso previo del personal a declaraciones individuales.
+La actualización solo consulta los datos: no borra, migra ni cambia clientes, firmas, módulos, monitores, dotación, pagos, inscripciones ni check-in. Los datos de prueba no están incluidos en el ZIP.
+
+ARCHIVOS
+familias.html (nuevo)
+assets/familias.js (nuevo)
+assets/familias.css (nuevo)
+assets/session.js (menú actualizado)
+api/declaraciones.js (consultas privadas dentro de la función existente)
+lib/customer-directory.js (nuevo)
 
 VALIDACIÓN
-67 pruebas automatizadas aprobadas. Vista comprobada con datos ficticios: dos participantes con Airtrail + Tirolesa pagado muestran 2 x #69 MEAT, $44.800 reconstruidos y saldo pendiente $0.
+72 pruebas automatizadas aprobadas, incluyendo búsqueda por RUT, permisos, historial paginado, familia sin reserva, menores de firmas anteriores, separación de familias y consulta sin escrituras. Comprobación visual del buscador, ficha y apertura de la declaración firmada con datos ficticios.
