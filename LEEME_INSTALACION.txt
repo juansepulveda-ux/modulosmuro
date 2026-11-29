@@ -1,24 +1,29 @@
-COLORES DE MÓDULOS EN INSCRIPCIONES
+CORRECCIÓN: DETALLE DE PRODUCTOS PAGADOS
+29 noviembre 2026
 
-Instala este paquete DESPUÉS de actualizacion_aviso_pago_clientes.zip, si todavía no has subido aquella actualización. Este ZIP solo incluye los seis archivos del cambio de colores, no reemplaza el repositorio completo.
+REQUISITO
+Tener instalada la actualización anterior actualizacion_reservas_cobros_productos.zip.
 
-1. Descomprime el ZIP.
-2. En la raíz del repositorio modulosmuro, usa Add file / Upload files.
-3. Sube configuracion.html, inscripciones.html y las carpetas assets y lib conservando las rutas. Reemplaza solo los archivos incluidos; no borres las carpetas existentes ni los demás archivos.
-4. Confirma los cambios y espera que Vercel termine el despliegue.
-5. Recarga Configuración e Inscripciones. Si sigues viendo la versión anterior, usa Ctrl+F5.
+INSTALACIÓN
+1. Descomprime este ZIP.
+2. Sube las carpetas assets y lib a la raíz del repositorio GitHub, conservando sus rutas y reemplazando estos tres archivos:
+   assets/reservas.js
+   lib/sales.js
+   lib/sales-options.js
+3. Confirma los cambios y espera que Vercel termine el despliegue.
+4. Abre Reservas y cobros y recarga con Ctrl+F5.
+No reemplaces el repositorio completo ni borres otras carpetas.
 
-USO
-Entra como administrador a Configuración y busca “Colores de módulos en Inscripciones”.
-Elige el color de Muro y el de Airtrail + Tirolesa y pulsa Guardar configuración.
-En Inscripciones, pulsa Actualizar para aplicar los colores nuevos. También se aplican durante la actualización automática habitual.
-Los valores iniciales son lila para Muro y celeste para Airtrail + Tirolesa.
-El fondo completo de cada caja cambia de color y el texto principal pasa automáticamente a blanco o negro para mantener contraste. El tipo de módulo también aparece con un título más grande. Los avisos y botones conservan sus estilos propios.
-Airtrail y Tirolesa siguen compartiendo módulo. Estos colores solo se aplican a las cajas de Inscripciones.
+QUÉ CAMBIA
+Los productos pagados permanecen visibles con su código, cantidad, precio unitario y subtotal. El saldo pendiente se muestra por separado y es $0 cuando todo está pagado. Las columnas de productos y cantidad consideran pagados y pendientes; se conserva la selección de columnas configurada.
 
-DATOS
-No incluye data/, no elimina módulos, dotación, clientes, inscripciones ni declaraciones y no requiere migración. Conserva la protección de reservas y los ajustes existentes. No cambia credenciales, variables de entorno ni funciones de Vercel.
-Guardar colores modifica únicamente la configuración mediante el mecanismo existente.
+PAGOS ANTERIORES
+Cuando existe detalle guardado al confirmar el pago, se conservan sus precios originales.
+Cuando solo existe la marca de pagado, se reconstruye el detalle desde las actividades del participante y se muestra su valor según el catálogo actual, identificado como reconstruido. Ese valor puede diferir del cobro histórico por descuentos o cambios de precio.
+La reconstrucción es de lectura: no modifica la base de datos ni inventa comprobantes históricos.
+
+DATOS EXISTENTES
+No elimina ni modifica clientes, módulos, dotación, inscripciones, pagos ni check-in. No requiere migración, nuevas variables ni cambios en vercel.json.
 
 VALIDACIÓN
-57 pruebas existentes aprobadas. Comprobación adicional de compatibilidad con ajustes anteriores y rechazo de colores inválidos. Revisión visual con datos ficticios: colores por defecto, guardado de color oscuro y texto blanco legible. No se accedió a producción.
+67 pruebas automatizadas aprobadas. Vista comprobada con datos ficticios: dos participantes con Airtrail + Tirolesa pagado muestran 2 x #69 MEAT, $44.800 reconstruidos y saldo pendiente $0.
