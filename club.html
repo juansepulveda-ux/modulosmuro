@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es" class="protected-pending"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Club de beneficios · Mallsport</title>
+<link rel="stylesheet" href="/assets/app.css"><link rel="stylesheet" href="/assets/reservas.css"><link rel="stylesheet" href="/assets/club.css">
+<script src="/assets/session.js" data-role="admin"></script><script src="/assets/theme.js" defer></script></head>
+<body><main class="shell" id="clubAdmin" hidden><div class="pagehead"><div><div class="eyebrow">Mallsport · Administración</div><h1>Club de beneficios</h1></div><span id="clubState" class="chip"></span></div>
+<nav class="club-tabs" aria-label="Secciones del club"><button data-tab="members" aria-pressed="true">Miembros</button><button data-tab="rules">Condiciones</button><button data-tab="history">Reconstrucción de pagos</button></nav>
+<div id="notice" class="notice" role="status"></div>
+<section id="members" class="panel"><h2>Miembros por familia</h2>
+<form id="searchClub" class="club-controls"><label class="field">RUT o nombre<input id="memberQ" type="search" maxlength="120"></label><label class="field">Estado<select id="memberFilter"><option value="all">Todos</option><option value="active">Activos</option><option value="inactive">Inactivos</option><option value="pending">Pendientes de revisión</option></select></label><button>Buscar</button></form>
+<div class="club-controls"><label class="field">Excel de miembros activos<select id="exportConsent"><option value="1">Con autorización para promociones</option><option value="0">Todos los activos</option></select></label><button class="secondary" id="exportClub">Descargar Excel</button></div>
+<p class="hint" id="memberCount" role="status"></p><div class="table-scroll"><table class="admin-table"><thead><tr><th>Adulto / RUT</th><th>Membresía</th><th>Acumulado</th><th>Revisión</th><th>Detalle</th></tr></thead><tbody id="memberRows"></tbody></table></div></section>
+<section id="rules" class="panel" hidden><h2>Condiciones del club</h2><form id="clubRules"><div class="form-grid">
+<label class="field">Nombre del club<input id="clubName" required maxlength="100"></label><label class="field">Mínimo acumulado (CLP)<input id="clubMinimum" type="number" min="1" step="1" placeholder="Sin configurar"></label>
+<label class="field">Días de la ventana móvil<input id="clubDays" type="number" min="1" max="3650" required></label><label class="check"><input id="clubEnabled" type="checkbox">Activar club</label>
+<label class="field wide">Descripción de beneficios externos<textarea id="clubBenefits" rows="3" maxlength="3000"></textarea></label></div>
+<h3>Descuento por producto o pack</h3><div class="form-grid" id="clubRates"></div><button>Guardar condiciones</button></form></section>
+<section id="history" class="panel" hidden><h2>Reconstrucción de pagos</h2><p>Revisa los comprobantes y las inscripciones pagadas de cada jornada. Al aplicar, se guarda un respaldo de la jornada y del catálogo antes de incorporar las compras al club.</p>
+<div class="club-controls"><label class="field">Jornada<select id="historyDay"></select></label><button id="listDays" class="secondary">Cargar jornadas</button><button id="previewDay">Ver vista previa</button></div>
+<details><summary>Procesar varias jornadas pendientes</summary><button id="previewBatch" class="secondary">Preparar resumen de jornadas pendientes</button><p id="batchSummary" role="status"></p><div id="batchRows"></div><button id="applyBatch" hidden>Respaldar y aplicar jornadas seleccionadas</button></details>
+<div id="historySummary" aria-live="polite"></div><div id="historyActions" class="club-controls" hidden><button class="secondary" id="downloadPreview">Descargar copia antes de aplicar</button><button id="applyDay">Respaldar y aplicar esta jornada</button><button class="secondary" id="downloadBackup" hidden>Descargar respaldo JSON</button></div></section>
+<dialog id="memberDialog"><div class="dialoghead"><h2 id="dialogTitle">Ficha de membresía</h2><button id="closeDialog" class="secondary small">Cerrar</button></div><div id="memberDetail" class="content"></div></dialog>
+</main><script type="module" src="/assets/club-admin.js"></script></body></html>

@@ -1,3 +1,4 @@
+import {familyClub} from '../lib/club-admin.js';
 import {send,errorResponse,fail} from '../lib/http.js';
 import {getSession} from '../lib/auth.js';
 import {customerSession,readDeclaration,canReadDeclaration} from '../lib/customers.js';
@@ -10,6 +11,7 @@ export default async function handler(req,res){try{
   if(!staff)fail(401,'Inicia sesión con tu cuenta de personal.');
   if(!['admin','vendedor'].includes(staff.role))fail(403,'Solo administración y ventas pueden consultar el directorio de familias.');
   const {action,id,cursor='0',q=''}=req.query;
+  if(action==='club-family')return send(res,200,await familyClub(id,true));
   if(action==='families')return send(res,200,await listFamilies(q,cursor));
   if(action==='family')return send(res,200,await familyDetail(id));
   if(action==='history')return send(res,200,await familyHistory(id,cursor));

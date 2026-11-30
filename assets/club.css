@@ -1,0 +1,9 @@
+.club-tabs,.club-controls {display:flex;align-items:end;gap:.75rem;flex-wrap:wrap;margin:1rem 0 1.4rem}
+.club-tabs {border-bottom:1px solid #d0d9dc;padding-bottom:.8rem}
+.club-tabs button[aria-pressed="false"] {background:#edf1f3;color:#233b4c}
+.club-controls .field {min-width:12rem;flex:1;margin:0}
+#clubAdmin [hidden] {display:none!important}
+#clubAdmin td small {display:block;overflow-wrap:anywhere}
+#clubAdmin dialog {width:min(880px,94vw);max-height:85vh;overflow:auto}
+#historySummary details {margin:.65rem 0}
+#clubRates {margin-bottom:1.4rem}

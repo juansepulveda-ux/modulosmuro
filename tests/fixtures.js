@@ -6,11 +6,26 @@ export function fixtures(){
  const redisCommand=args=>{
   const [cmd,...v]=args;
   if(cmd==='SCAN'){const pattern=v[v.indexOf('MATCH')+1],stem=pattern.slice(0,-1),keys=[...store.keys()].filter(k=>k.startsWith(stem)&&get(k)!==null).sort();const offset=Number(v[0]),size=Number(v[v.indexOf('COUNT')+1])||30;return [offset+size>=keys.length?'0':String(offset+size),keys.slice(offset,offset+size)];}
+  if(cmd==='HVALS')return Object.values(get(v[0])||{});
   if(cmd==='GET')return get(v[0]);
   if(cmd==='DEL'){const had=get(v[0])!==null;store.delete(v[0]);return Number(had)}
   if(cmd==='SET'){if(v.includes('NX')&&get(v[0])!==null)return null;const px=v.indexOf('PX'),ex=v.indexOf('EX');put(v[0],v[1],px>=0?Date.now()+Number(v[px+1]):ex>=0?Date.now()+Number(v[ex+1])*1000:null);return 'OK'}
   if(cmd==='EVAL'){
    const [script,n,...rest]=v,keys=rest.slice(0,n),argv=rest.slice(n);
+   if(script.startsWith('-- club-consent-commit-v1')){
+     if(get(keys[0])!==argv[0])return 0;
+     put(keys[2],String(Number(get(keys[2])||0)+1));put(keys[1],argv[1]);return 1;
+   }
+   if(script.startsWith('-- club-financial-commit-v1')){
+    const [lock,day,epoch,settings,backup,...families]=keys;
+    const [token,data,version,revision,until,date,snapshot,...values]=argv;
+    if(get(lock)!==token || (version!=='' && String(get(epoch)||'0')!==String(version)) ||
+       (revision!=='' && (JSON.parse(get(settings)||'{}').revision||0)!==Number(revision)) ||
+       (until!=='' && Date.now()>=Number(until)))return 0;
+    if(snapshot && !get(backup))put(backup,snapshot);
+    families.forEach((key,i)=>{const map=get(key)||{};if(values[i])map[date]=values[i];else delete map[date];put(key,map);});
+    put(day,data);put(epoch,String(Number(get(epoch)||0)+1));return 1;
+   }
    if(script.includes("'INCR'")){const count=Number(get(keys[0])||0)+1;put(keys[0],String(count),store.get(keys[0])?.expiry||Date.now()+900000);return count}
    if(get(keys[0])!==argv[0])return 0;
    if(script.includes("'PTTL'"))return Number(store.get(keys[0]).expiry-Date.now()>10000);

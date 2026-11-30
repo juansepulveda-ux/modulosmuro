@@ -1,6 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
+    { "source": "/api/mantenimiento", "destination": "/api/publico?action=mantenimiento" },
     {
       "source": "/planificador",
       "destination": "/planificador.html"
