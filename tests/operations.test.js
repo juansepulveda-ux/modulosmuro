@@ -11,7 +11,7 @@ import {exportPage,range} from '../lib/reporting.js';
 import auth from '../api/auth.js';
 import config from '../api/configuracion.js';
 import datos from '../api/datos.js';
-import mantenimiento from '../api/mantenimiento.js';
+import mantenimiento from '../lib/mantenimiento.js';
 mock.timers.enable({apis:['Date'],now:Date.parse('2026-11-24T12:00:00Z')});setupEnvironment();
 const date='2026-11-24',seller={username:'ventas',role:'vendedor'},modules=modulesFrom(demoPlans()),m=modules.find(m=>m.key==='muro:600');
 const clock=minute=>({date,minute,now:new Date(Date.parse(date+'T03:00:00Z')+minute*60000).toISOString()});

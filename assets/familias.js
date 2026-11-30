@@ -1,3 +1,4 @@
+import {memberHtml} from './club-view.js';
 import {$,api,escape as esc,notice,labels,time} from './common.js';
 const fmt=new Intl.DateTimeFormat('es-CL',{timeZone:'America/Santiago',dateStyle:'short',timeStyle:'short',hourCycle:'h23'});
 const stamp=v=>v&&!isNaN(new Date(v))?fmt.format(new Date(v)):'Sin registro';
@@ -53,8 +54,10 @@ async function scanDetail(kind){
  finally{if(epoch===detailEpoch){state.busy=false;render();detailBusy();}}
 }
 async function openFamily(id){
- const epoch=++detailEpoch;detail=null;$('familyTitle').textContent='Cargando familia…';$('familyProfile').innerHTML='';$('historyRows').innerHTML='';$('bookingRows').innerHTML='';$('historyProgress').textContent='';$('bookingProgress').textContent='';['historyMore','bookingMore','stopDetail'].forEach(k=>$(k).hidden=true);notice('',false,'familyNotice');$('familyDialog').showModal();
- try{const r=await api(endpoint('family',{id}));if(epoch!==detailEpoch)return;const state=()=>({cursor:'0',rows:new Map(),busy:false,done:false,stop:false});detail={id,today:r.today,history:state(),bookings:state()};renderProfile(r.family,r.today);scanDetail('history');scanDetail('bookings');}catch(e){if(epoch===detailEpoch)notice(e.message,true,'familyNotice');}
+ const epoch=++detailEpoch;detail=null;$('familyClub').replaceChildren();$('familyTitle').textContent='Cargando familia…';$('familyProfile').innerHTML='';$('historyRows').innerHTML='';$('bookingRows').innerHTML='';$('historyProgress').textContent='';$('bookingProgress').textContent='';['historyMore','bookingMore','stopDetail'].forEach(k=>$(k).hidden=true);notice('',false,'familyNotice');$('familyDialog').showModal();
+ try{const r=await api(endpoint('family',{id}));if(epoch!==detailEpoch)return;const state=()=>({cursor:'0',rows:new Map(),busy:false,done:false,stop:false});detail={id,today:r.today,history:state(),bookings:state()};renderProfile(r.family,r.today);
+ api(endpoint('club-family',{id})).then(m=>{if(epoch===detailEpoch)$('familyClub').innerHTML=memberHtml(m,true);}).catch(e=>{if(epoch===detailEpoch)$('familyClub').textContent=e.message;});
+ scanDetail('history');scanDetail('bookings');}catch(e){if(epoch===detailEpoch)notice(e.message,true,'familyNotice');}
 }
 $('closeFamily').onclick=()=>$('familyDialog').close();
 $('familyDialog').addEventListener('close',()=>{detailEpoch++;detail=null;});

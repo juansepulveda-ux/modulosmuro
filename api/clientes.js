@@ -1,3 +1,4 @@
+import {familyClub, preference, setPreference} from '../lib/club-admin.js';
 import {send,errorResponse,mutation,fail,chileClock} from '../lib/http.js';
 import {customerSession,customerLogout,accessCustomer,safeProfile,canReadDeclaration,rateLimit,readCustomer,withCustomer,readDeclaration} from '../lib/customers.js';
 import {validateFamily,makeDeclaration,declarationText,DECLARATION_VERSION,TERMS_URL,PRIVACY_URL,uuid} from '../lib/declarations.js';
@@ -13,6 +14,7 @@ export default async function handler(req,res){try{
   const action=req.query.action||'me';
   if(action==='text')return send(res,200,{version:DECLARATION_VERSION,paragraphs:declarationText(req.query.mode||'self'),termsUrl:TERMS_URL,privacyUrl:PRIVACY_URL});
   const session=await customerSession(req);
+  if(action==='club')return send(res,200,{membership:await familyClub(session.id),promo:await preference(session.id)});
   if(action==='me')return send(res,200,{profile:safeProfile(await readCustomer(session.id)),clock:chileClock()});
   if(action==='receipt'){
    if(!uuid(req.query.declarationId)||!uuid(req.query.orderId))fail(400,'Referencia de reserva inválida.');
@@ -39,6 +41,7 @@ export default async function handler(req,res){try{
  if(b.action==='access')return send(res,200,await accessCustomer(req,res));
  if(b.action==='logout'){await customerLogout(req,res);return send(res,200,{ok:true});}
  const session=await customerSession(req);
+ if(b.action==='club-promo')return send(res,200,await setPreference(session.id,b));
  if(b.action==='declare'){
   await rateLimit(req,'declarations',session.id,60,86400);
   if(!uuid(b.id))fail(400,'Identificador inválido.');
