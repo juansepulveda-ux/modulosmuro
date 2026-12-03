@@ -289,12 +289,12 @@
     },
     {
       "id": "p_2cef7828-99a5-471f-b8b6-0f0bd711992c",
-      "name": "Susan Espinoza",
-      "nick": "Susan",
-      "active": true,
+      "name": "NN",
+      "nick": "",
+      "active": false,
       "areas": {
         "muro": false,
-        "airtrail": true
+        "airtrail": false
       },
       "needsReview": false,
       "defaultStart": "12:00",
@@ -464,6 +464,6 @@
       }
     }
   ],
-  "updatedAt": "2026-11-29T11:26:59.459Z",
+  "updatedAt": "2026-12-03T00:35:39.506Z",
   "updatedBy": "admin"
 }
