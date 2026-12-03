@@ -445,7 +445,7 @@
       "id": "p_94819ddd-eae0-4f6a-9018-71edc91dd5bd",
       "name": "Antonia Castillo",
       "nick": "Anto",
-      "active": true,
+      "active": false,
       "areas": {
         "muro": true,
         "airtrail": false
@@ -464,6 +464,6 @@
       }
     }
   ],
-  "updatedAt": "2026-12-03T00:35:39.506Z",
+  "updatedAt": "2026-12-03T00:35:49.188Z",
   "updatedBy": "admin"
 }
