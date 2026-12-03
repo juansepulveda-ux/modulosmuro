@@ -1,23 +1,23 @@
 {
   "sourceRoster": {
     "date": "2026-12-04",
-    "revision": 1,
+    "revision": 2,
     "baseRevision": "aebb2a5c5e1191b771a1d0f683fd7c3c652d26bc",
-    "importedAt": "2026-12-03T21:08:16.869Z"
+    "importedAt": "2026-12-03T21:21:10.525Z"
   },
   "version": 12,
   "type": "airtrail-tirolesa",
-  "createdAt": "2026-12-03T21:09:18.140Z",
+  "createdAt": "2026-12-03T21:21:44.295Z",
   "date": "2026-12-04",
   "config": {
     "dayStart": "10:00",
     "dayEnd": "20:00",
-    "firstStart": "16:00",
+    "firstStart": "13:00",
     "interval": 60,
     "intervals": [
       {
         "start": "10:00",
-        "end": "13:00",
+        "end": "13:10",
         "interval": 60
       },
       {
@@ -37,7 +37,7 @@
       "id": "p_xiagwrd",
       "name": "James Almuna",
       "nick": "James",
-      "arrival": "16:00",
+      "arrival": "13:00",
       "departure": "20:00",
       "preferred": "launch",
       "skills": {
@@ -47,16 +47,16 @@
         "poles": false
       },
       "idx": 0,
-      "arrivalMin": 960,
+      "arrivalMin": 780,
       "departureMin": 1200
     },
     {
       "id": "p_042384cc-7bf8-49a2-a899-ff73f4c10c75",
       "name": "Daniela Gutiérrez",
       "nick": "Dani",
-      "arrival": "16:00",
+      "arrival": "13:00",
       "departure": "20:00",
-      "preferred": "equip",
+      "preferred": "",
       "skills": {
         "brake": false,
         "launch": false,
@@ -64,7 +64,7 @@
         "poles": false
       },
       "idx": 1,
-      "arrivalMin": 960,
+      "arrivalMin": 780,
       "departureMin": 1200
     },
     {
@@ -78,7 +78,7 @@
         "brake": true,
         "launch": true,
         "equip": true,
-        "poles": true
+        "poles": false
       },
       "idx": 2,
       "arrivalMin": 600,
@@ -88,6 +88,281 @@
   "modules": [
     {
       "id": 1,
+      "start": 780,
+      "equipStart": 780,
+      "equipEnd": 800,
+      "launchStart": 800,
+      "end": 820,
+      "assign": {
+        "equipMain": [
+          {
+            "moduleId": 1,
+            "role": "equipMain",
+            "label": "Equipamiento",
+            "skill": "equip",
+            "baseStart": 780,
+            "start": 780,
+            "end": 800,
+            "assigned": 1,
+            "order": 3
+          }
+        ],
+        "brakeMain": [
+          {
+            "moduleId": 1,
+            "role": "brakeMain",
+            "label": "Freno",
+            "skill": "brake",
+            "baseStart": 800,
+            "start": 800,
+            "end": 820,
+            "assigned": 2,
+            "order": 1
+          }
+        ],
+        "launchMain": [
+          {
+            "moduleId": 1,
+            "role": "launchMain",
+            "label": "Lanzamiento",
+            "skill": "launch",
+            "baseStart": 800,
+            "start": 800,
+            "end": 820,
+            "assigned": 0,
+            "order": 2
+          }
+        ]
+      },
+      "intervalSegment": {
+        "start": 600,
+        "end": 790,
+        "interval": 60
+      },
+      "activeStaff": 3
+    },
+    {
+      "id": 2,
+      "start": 840,
+      "equipStart": 840,
+      "equipEnd": 860,
+      "launchStart": 860,
+      "end": 880,
+      "assign": {
+        "equipMain": [
+          {
+            "moduleId": 2,
+            "role": "equipMain",
+            "label": "Equipamiento",
+            "skill": "equip",
+            "baseStart": 840,
+            "start": 840,
+            "end": 860,
+            "assigned": 1,
+            "order": 3
+          }
+        ],
+        "brakeMain": [
+          {
+            "moduleId": 2,
+            "role": "brakeMain",
+            "label": "Freno",
+            "skill": "brake",
+            "baseStart": 860,
+            "start": 860,
+            "end": 880,
+            "assigned": 2,
+            "order": 1
+          }
+        ],
+        "launchMain": [
+          {
+            "moduleId": 2,
+            "role": "launchMain",
+            "label": "Lanzamiento",
+            "skill": "launch",
+            "baseStart": 860,
+            "start": 860,
+            "end": 880,
+            "assigned": 0,
+            "order": 2
+          }
+        ]
+      },
+      "intervalSegment": {
+        "start": 840,
+        "end": 1200,
+        "interval": 30
+      },
+      "activeStaff": 3
+    },
+    {
+      "id": 3,
+      "start": 870,
+      "equipStart": 870,
+      "equipEnd": 890,
+      "launchStart": 890,
+      "end": 910,
+      "assign": {
+        "equipMain": [
+          {
+            "moduleId": 3,
+            "role": "equipMain",
+            "label": "Equipamiento",
+            "skill": "equip",
+            "baseStart": 870,
+            "start": 870,
+            "end": 890,
+            "assigned": 1,
+            "order": 3
+          }
+        ],
+        "brakeMain": [
+          {
+            "moduleId": 3,
+            "role": "brakeMain",
+            "label": "Freno",
+            "skill": "brake",
+            "baseStart": 890,
+            "start": 890,
+            "end": 910,
+            "assigned": 2,
+            "order": 1
+          }
+        ],
+        "launchMain": [
+          {
+            "moduleId": 3,
+            "role": "launchMain",
+            "label": "Lanzamiento",
+            "skill": "launch",
+            "baseStart": 890,
+            "start": 890,
+            "end": 910,
+            "assigned": 0,
+            "order": 2
+          }
+        ]
+      },
+      "intervalSegment": {
+        "start": 840,
+        "end": 1200,
+        "interval": 30
+      },
+      "activeStaff": 3
+    },
+    {
+      "id": 4,
+      "start": 900,
+      "equipStart": 900,
+      "equipEnd": 920,
+      "launchStart": 920,
+      "end": 940,
+      "assign": {
+        "equipMain": [
+          {
+            "moduleId": 4,
+            "role": "equipMain",
+            "label": "Equipamiento",
+            "skill": "equip",
+            "baseStart": 900,
+            "start": 900,
+            "end": 920,
+            "assigned": 1,
+            "order": 3
+          }
+        ],
+        "brakeMain": [
+          {
+            "moduleId": 4,
+            "role": "brakeMain",
+            "label": "Freno",
+            "skill": "brake",
+            "baseStart": 920,
+            "start": 920,
+            "end": 940,
+            "assigned": 2,
+            "order": 1
+          }
+        ],
+        "launchMain": [
+          {
+            "moduleId": 4,
+            "role": "launchMain",
+            "label": "Lanzamiento",
+            "skill": "launch",
+            "baseStart": 920,
+            "start": 920,
+            "end": 940,
+            "assigned": 0,
+            "order": 2
+          }
+        ]
+      },
+      "intervalSegment": {
+        "start": 840,
+        "end": 1200,
+        "interval": 30
+      },
+      "activeStaff": 3
+    },
+    {
+      "id": 5,
+      "start": 930,
+      "equipStart": 930,
+      "equipEnd": 950,
+      "launchStart": 950,
+      "end": 970,
+      "assign": {
+        "equipMain": [
+          {
+            "moduleId": 5,
+            "role": "equipMain",
+            "label": "Equipamiento",
+            "skill": "equip",
+            "baseStart": 930,
+            "start": 930,
+            "end": 950,
+            "assigned": 1,
+            "order": 3
+          }
+        ],
+        "brakeMain": [
+          {
+            "moduleId": 5,
+            "role": "brakeMain",
+            "label": "Freno",
+            "skill": "brake",
+            "baseStart": 950,
+            "start": 950,
+            "end": 970,
+            "assigned": 2,
+            "order": 1
+          }
+        ],
+        "launchMain": [
+          {
+            "moduleId": 5,
+            "role": "launchMain",
+            "label": "Lanzamiento",
+            "skill": "launch",
+            "baseStart": 950,
+            "start": 950,
+            "end": 970,
+            "assigned": 0,
+            "order": 2
+          }
+        ]
+      },
+      "intervalSegment": {
+        "start": 840,
+        "end": 1200,
+        "interval": 30
+      },
+      "activeStaff": 3
+    },
+    {
+      "id": 6,
       "start": 960,
       "equipStart": 960,
       "equipEnd": 980,
@@ -96,7 +371,7 @@
       "assign": {
         "equipMain": [
           {
-            "moduleId": 1,
+            "moduleId": 6,
             "role": "equipMain",
             "label": "Equipamiento",
             "skill": "equip",
@@ -109,7 +384,7 @@
         ],
         "brakeMain": [
           {
-            "moduleId": 1,
+            "moduleId": 6,
             "role": "brakeMain",
             "label": "Freno",
             "skill": "brake",
@@ -122,7 +397,7 @@
         ],
         "launchMain": [
           {
-            "moduleId": 1,
+            "moduleId": 6,
             "role": "launchMain",
             "label": "Lanzamiento",
             "skill": "launch",
@@ -148,6 +423,171 @@
       "role": "equipMain",
       "label": "Equipamiento",
       "skill": "equip",
+      "baseStart": 780,
+      "start": 780,
+      "end": 800,
+      "assigned": 1,
+      "order": 3
+    },
+    {
+      "moduleId": 1,
+      "role": "brakeMain",
+      "label": "Freno",
+      "skill": "brake",
+      "baseStart": 800,
+      "start": 800,
+      "end": 820,
+      "assigned": 2,
+      "order": 1
+    },
+    {
+      "moduleId": 1,
+      "role": "launchMain",
+      "label": "Lanzamiento",
+      "skill": "launch",
+      "baseStart": 800,
+      "start": 800,
+      "end": 820,
+      "assigned": 0,
+      "order": 2
+    },
+    {
+      "moduleId": 2,
+      "role": "equipMain",
+      "label": "Equipamiento",
+      "skill": "equip",
+      "baseStart": 840,
+      "start": 840,
+      "end": 860,
+      "assigned": 1,
+      "order": 3
+    },
+    {
+      "moduleId": 2,
+      "role": "brakeMain",
+      "label": "Freno",
+      "skill": "brake",
+      "baseStart": 860,
+      "start": 860,
+      "end": 880,
+      "assigned": 2,
+      "order": 1
+    },
+    {
+      "moduleId": 2,
+      "role": "launchMain",
+      "label": "Lanzamiento",
+      "skill": "launch",
+      "baseStart": 860,
+      "start": 860,
+      "end": 880,
+      "assigned": 0,
+      "order": 2
+    },
+    {
+      "moduleId": 3,
+      "role": "equipMain",
+      "label": "Equipamiento",
+      "skill": "equip",
+      "baseStart": 870,
+      "start": 870,
+      "end": 890,
+      "assigned": 1,
+      "order": 3
+    },
+    {
+      "moduleId": 3,
+      "role": "brakeMain",
+      "label": "Freno",
+      "skill": "brake",
+      "baseStart": 890,
+      "start": 890,
+      "end": 910,
+      "assigned": 2,
+      "order": 1
+    },
+    {
+      "moduleId": 3,
+      "role": "launchMain",
+      "label": "Lanzamiento",
+      "skill": "launch",
+      "baseStart": 890,
+      "start": 890,
+      "end": 910,
+      "assigned": 0,
+      "order": 2
+    },
+    {
+      "moduleId": 4,
+      "role": "equipMain",
+      "label": "Equipamiento",
+      "skill": "equip",
+      "baseStart": 900,
+      "start": 900,
+      "end": 920,
+      "assigned": 1,
+      "order": 3
+    },
+    {
+      "moduleId": 4,
+      "role": "brakeMain",
+      "label": "Freno",
+      "skill": "brake",
+      "baseStart": 920,
+      "start": 920,
+      "end": 940,
+      "assigned": 2,
+      "order": 1
+    },
+    {
+      "moduleId": 4,
+      "role": "launchMain",
+      "label": "Lanzamiento",
+      "skill": "launch",
+      "baseStart": 920,
+      "start": 920,
+      "end": 940,
+      "assigned": 0,
+      "order": 2
+    },
+    {
+      "moduleId": 5,
+      "role": "equipMain",
+      "label": "Equipamiento",
+      "skill": "equip",
+      "baseStart": 930,
+      "start": 930,
+      "end": 950,
+      "assigned": 1,
+      "order": 3
+    },
+    {
+      "moduleId": 5,
+      "role": "brakeMain",
+      "label": "Freno",
+      "skill": "brake",
+      "baseStart": 950,
+      "start": 950,
+      "end": 970,
+      "assigned": 2,
+      "order": 1
+    },
+    {
+      "moduleId": 5,
+      "role": "launchMain",
+      "label": "Lanzamiento",
+      "skill": "launch",
+      "baseStart": 950,
+      "start": 950,
+      "end": 970,
+      "assigned": 0,
+      "order": 2
+    },
+    {
+      "moduleId": 6,
+      "role": "equipMain",
+      "label": "Equipamiento",
+      "skill": "equip",
       "baseStart": 960,
       "start": 960,
       "end": 980,
@@ -155,7 +595,7 @@
       "order": 3
     },
     {
-      "moduleId": 1,
+      "moduleId": 6,
       "role": "brakeMain",
       "label": "Freno",
       "skill": "brake",
@@ -166,7 +606,7 @@
       "order": 1
     },
     {
-      "moduleId": 1,
+      "moduleId": 6,
       "role": "launchMain",
       "label": "Lanzamiento",
       "skill": "launch",
@@ -363,7 +803,17 @@
       "end": 790,
       "cells": {
         "0": null,
-        "1": null,
+        "1": {
+          "moduleId": 1,
+          "role": "equipMain",
+          "label": "Equipamiento",
+          "skill": "equip",
+          "baseStart": 780,
+          "start": 780,
+          "end": 800,
+          "assigned": 1,
+          "order": 3
+        },
         "2": null
       },
       "break": false
@@ -373,7 +823,17 @@
       "end": 800,
       "cells": {
         "0": null,
-        "1": null,
+        "1": {
+          "moduleId": 1,
+          "role": "equipMain",
+          "label": "Equipamiento",
+          "skill": "equip",
+          "baseStart": 780,
+          "start": 780,
+          "end": 800,
+          "assigned": 1,
+          "order": 3
+        },
         "2": null
       },
       "break": false
@@ -382,9 +842,29 @@
       "start": 800,
       "end": 810,
       "cells": {
-        "0": null,
+        "0": {
+          "moduleId": 1,
+          "role": "launchMain",
+          "label": "Lanzamiento",
+          "skill": "launch",
+          "baseStart": 800,
+          "start": 800,
+          "end": 820,
+          "assigned": 0,
+          "order": 2
+        },
         "1": null,
-        "2": null
+        "2": {
+          "moduleId": 1,
+          "role": "brakeMain",
+          "label": "Freno",
+          "skill": "brake",
+          "baseStart": 800,
+          "start": 800,
+          "end": 820,
+          "assigned": 2,
+          "order": 1
+        }
       },
       "break": false
     },
@@ -392,9 +872,29 @@
       "start": 810,
       "end": 820,
       "cells": {
-        "0": null,
+        "0": {
+          "moduleId": 1,
+          "role": "launchMain",
+          "label": "Lanzamiento",
+          "skill": "launch",
+          "baseStart": 800,
+          "start": 800,
+          "end": 820,
+          "assigned": 0,
+          "order": 2
+        },
         "1": null,
-        "2": null
+        "2": {
+          "moduleId": 1,
+          "role": "brakeMain",
+          "label": "Freno",
+          "skill": "brake",
+          "baseStart": 800,
+          "start": 800,
+          "end": 820,
+          "assigned": 2,
+          "order": 1
+        }
       },
       "break": false
     },
@@ -423,7 +923,17 @@
       "end": 850,
       "cells": {
         "0": null,
-        "1": null,
+        "1": {
+          "moduleId": 2,
+          "role": "equipMain",
+          "label": "Equipamiento",
+          "skill": "equip",
+          "baseStart": 840,
+          "start": 840,
+          "end": 860,
+          "assigned": 1,
+          "order": 3
+        },
         "2": null
       },
       "break": false
@@ -433,7 +943,17 @@
       "end": 860,
       "cells": {
         "0": null,
-        "1": null,
+        "1": {
+          "moduleId": 2,
+          "role": "equipMain",
+          "label": "Equipamiento",
+          "skill": "equip",
+          "baseStart": 840,
+          "start": 840,
+          "end": 860,
+          "assigned": 1,
+          "order": 3
+        },
         "2": null
       },
       "break": false
@@ -442,9 +962,29 @@
       "start": 860,
       "end": 870,
       "cells": {
-        "0": null,
+        "0": {
+          "moduleId": 2,
+          "role": "launchMain",
+          "label": "Lanzamiento",
+          "skill": "launch",
+          "baseStart": 860,
+          "start": 860,
+          "end": 880,
+          "assigned": 0,
+          "order": 2
+        },
         "1": null,
-        "2": null
+        "2": {
+          "moduleId": 2,
+          "role": "brakeMain",
+          "label": "Freno",
+          "skill": "brake",
+          "baseStart": 860,
+          "start": 860,
+          "end": 880,
+          "assigned": 2,
+          "order": 1
+        }
       },
       "break": false
     },
@@ -452,9 +992,39 @@
       "start": 870,
       "end": 880,
       "cells": {
-        "0": null,
-        "1": null,
-        "2": null
+        "0": {
+          "moduleId": 2,
+          "role": "launchMain",
+          "label": "Lanzamiento",
+          "skill": "launch",
+          "baseStart": 860,
+          "start": 860,
+          "end": 880,
+          "assigned": 0,
+          "order": 2
+        },
+        "1": {
+          "moduleId": 3,
+          "role": "equipMain",
+          "label": "Equipamiento",
+          "skill": "equip",
+          "baseStart": 870,
+          "start": 870,
+          "end": 890,
+          "assigned": 1,
+          "order": 3
+        },
+        "2": {
+          "moduleId": 2,
+          "role": "brakeMain",
+          "label": "Freno",
+          "skill": "brake",
+          "baseStart": 860,
+          "start": 860,
+          "end": 880,
+          "assigned": 2,
+          "order": 1
+        }
       },
       "break": false
     },
@@ -463,7 +1033,17 @@
       "end": 890,
       "cells": {
         "0": null,
-        "1": null,
+        "1": {
+          "moduleId": 3,
+          "role": "equipMain",
+          "label": "Equipamiento",
+          "skill": "equip",
+          "baseStart": 870,
+          "start": 870,
+          "end": 890,
+          "assigned": 1,
+          "order": 3
+        },
         "2": null
       },
       "break": false
@@ -472,9 +1052,29 @@
       "start": 890,
       "end": 900,
       "cells": {
-        "0": null,
+        "0": {
+          "moduleId": 3,
+          "role": "launchMain",
+          "label": "Lanzamiento",
+          "skill": "launch",
+          "baseStart": 890,
+          "start": 890,
+          "end": 910,
+          "assigned": 0,
+          "order": 2
+        },
         "1": null,
-        "2": null
+        "2": {
+          "moduleId": 3,
+          "role": "brakeMain",
+          "label": "Freno",
+          "skill": "brake",
+          "baseStart": 890,
+          "start": 890,
+          "end": 910,
+          "assigned": 2,
+          "order": 1
+        }
       },
       "break": false
     },
@@ -482,9 +1082,39 @@
       "start": 900,
       "end": 910,
       "cells": {
-        "0": null,
-        "1": null,
-        "2": null
+        "0": {
+          "moduleId": 3,
+          "role": "launchMain",
+          "label": "Lanzamiento",
+          "skill": "launch",
+          "baseStart": 890,
+          "start": 890,
+          "end": 910,
+          "assigned": 0,
+          "order": 2
+        },
+        "1": {
+          "moduleId": 4,
+          "role": "equipMain",
+          "label": "Equipamiento",
+          "skill": "equip",
+          "baseStart": 900,
+          "start": 900,
+          "end": 920,
+          "assigned": 1,
+          "order": 3
+        },
+        "2": {
+          "moduleId": 3,
+          "role": "brakeMain",
+          "label": "Freno",
+          "skill": "brake",
+          "baseStart": 890,
+          "start": 890,
+          "end": 910,
+          "assigned": 2,
+          "order": 1
+        }
       },
       "break": false
     },
@@ -493,7 +1123,17 @@
       "end": 920,
       "cells": {
         "0": null,
-        "1": null,
+        "1": {
+          "moduleId": 4,
+          "role": "equipMain",
+          "label": "Equipamiento",
+          "skill": "equip",
+          "baseStart": 900,
+          "start": 900,
+          "end": 920,
+          "assigned": 1,
+          "order": 3
+        },
         "2": null
       },
       "break": false
@@ -502,9 +1142,29 @@
       "start": 920,
       "end": 930,
       "cells": {
-        "0": null,
+        "0": {
+          "moduleId": 4,
+          "role": "launchMain",
+          "label": "Lanzamiento",
+          "skill": "launch",
+          "baseStart": 920,
+          "start": 920,
+          "end": 940,
+          "assigned": 0,
+          "order": 2
+        },
         "1": null,
-        "2": null
+        "2": {
+          "moduleId": 4,
+          "role": "brakeMain",
+          "label": "Freno",
+          "skill": "brake",
+          "baseStart": 920,
+          "start": 920,
+          "end": 940,
+          "assigned": 2,
+          "order": 1
+        }
       },
       "break": false
     },
@@ -512,9 +1172,39 @@
       "start": 930,
       "end": 940,
       "cells": {
-        "0": null,
-        "1": null,
-        "2": null
+        "0": {
+          "moduleId": 4,
+          "role": "launchMain",
+          "label": "Lanzamiento",
+          "skill": "launch",
+          "baseStart": 920,
+          "start": 920,
+          "end": 940,
+          "assigned": 0,
+          "order": 2
+        },
+        "1": {
+          "moduleId": 5,
+          "role": "equipMain",
+          "label": "Equipamiento",
+          "skill": "equip",
+          "baseStart": 930,
+          "start": 930,
+          "end": 950,
+          "assigned": 1,
+          "order": 3
+        },
+        "2": {
+          "moduleId": 4,
+          "role": "brakeMain",
+          "label": "Freno",
+          "skill": "brake",
+          "baseStart": 920,
+          "start": 920,
+          "end": 940,
+          "assigned": 2,
+          "order": 1
+        }
       },
       "break": false
     },
@@ -523,7 +1213,17 @@
       "end": 950,
       "cells": {
         "0": null,
-        "1": null,
+        "1": {
+          "moduleId": 5,
+          "role": "equipMain",
+          "label": "Equipamiento",
+          "skill": "equip",
+          "baseStart": 930,
+          "start": 930,
+          "end": 950,
+          "assigned": 1,
+          "order": 3
+        },
         "2": null
       },
       "break": false
@@ -532,9 +1232,29 @@
       "start": 950,
       "end": 960,
       "cells": {
-        "0": null,
+        "0": {
+          "moduleId": 5,
+          "role": "launchMain",
+          "label": "Lanzamiento",
+          "skill": "launch",
+          "baseStart": 950,
+          "start": 950,
+          "end": 970,
+          "assigned": 0,
+          "order": 2
+        },
         "1": null,
-        "2": null
+        "2": {
+          "moduleId": 5,
+          "role": "brakeMain",
+          "label": "Freno",
+          "skill": "brake",
+          "baseStart": 950,
+          "start": 950,
+          "end": 970,
+          "assigned": 2,
+          "order": 1
+        }
       },
       "break": false
     },
@@ -542,9 +1262,19 @@
       "start": 960,
       "end": 970,
       "cells": {
-        "0": null,
+        "0": {
+          "moduleId": 5,
+          "role": "launchMain",
+          "label": "Lanzamiento",
+          "skill": "launch",
+          "baseStart": 950,
+          "start": 950,
+          "end": 970,
+          "assigned": 0,
+          "order": 2
+        },
         "1": {
-          "moduleId": 1,
+          "moduleId": 6,
           "role": "equipMain",
           "label": "Equipamiento",
           "skill": "equip",
@@ -554,7 +1284,17 @@
           "assigned": 1,
           "order": 3
         },
-        "2": null
+        "2": {
+          "moduleId": 5,
+          "role": "brakeMain",
+          "label": "Freno",
+          "skill": "brake",
+          "baseStart": 950,
+          "start": 950,
+          "end": 970,
+          "assigned": 2,
+          "order": 1
+        }
       },
       "break": false
     },
@@ -564,7 +1304,7 @@
       "cells": {
         "0": null,
         "1": {
-          "moduleId": 1,
+          "moduleId": 6,
           "role": "equipMain",
           "label": "Equipamiento",
           "skill": "equip",
@@ -583,7 +1323,7 @@
       "end": 990,
       "cells": {
         "0": {
-          "moduleId": 1,
+          "moduleId": 6,
           "role": "launchMain",
           "label": "Lanzamiento",
           "skill": "launch",
@@ -595,7 +1335,7 @@
         },
         "1": null,
         "2": {
-          "moduleId": 1,
+          "moduleId": 6,
           "role": "brakeMain",
           "label": "Freno",
           "skill": "brake",
@@ -613,7 +1353,7 @@
       "end": 1000,
       "cells": {
         "0": {
-          "moduleId": 1,
+          "moduleId": 6,
           "role": "launchMain",
           "label": "Lanzamiento",
           "skill": "launch",
@@ -625,7 +1365,7 @@
         },
         "1": null,
         "2": {
-          "moduleId": 1,
+          "moduleId": 6,
           "role": "brakeMain",
           "label": "Freno",
           "skill": "brake",
@@ -843,10 +1583,6 @@
     "Inicio 10:00 omitido: no se puede completar Equipamiento + Freno + Lanzamiento respetando horarios, breaks y competencias.",
     "Inicio 11:00 omitido: no se puede completar Equipamiento + Freno + Lanzamiento respetando horarios, breaks y competencias.",
     "Inicio 12:00 omitido: no se puede completar Equipamiento + Freno + Lanzamiento respetando horarios, breaks y competencias.",
-    "Inicio 14:00 omitido: no se puede completar Equipamiento + Freno + Lanzamiento respetando horarios, breaks y competencias.",
-    "Inicio 14:30 omitido: no se puede completar Equipamiento + Freno + Lanzamiento respetando horarios, breaks y competencias.",
-    "Inicio 15:00 omitido: no se puede completar Equipamiento + Freno + Lanzamiento respetando horarios, breaks y competencias.",
-    "Inicio 15:30 omitido: no se puede completar Equipamiento + Freno + Lanzamiento respetando horarios, breaks y competencias.",
     "Inicio 16:30 omitido: no se puede completar Equipamiento + Freno + Lanzamiento respetando horarios, breaks y competencias.",
     "Inicio 17:00 omitido: no se puede completar Equipamiento + Freno + Lanzamiento respetando horarios, breaks y competencias.",
     "Inicio 17:30 omitido: no se puede completar Equipamiento + Freno + Lanzamiento respetando horarios, breaks y competencias.",
@@ -856,12 +1592,12 @@
   ],
   "missingRequired": 0,
   "missingOptional": 0,
-  "skippedModules": 13,
+  "skippedModules": 9,
   "breakAudit": [
     {
       "idx": 0,
       "nick": "James",
-      "arrival": "16:00",
+      "arrival": "13:00",
       "departure": "20:00",
       "preferred": "launch",
       "breaks": []
@@ -869,9 +1605,9 @@
     {
       "idx": 1,
       "nick": "Dani",
-      "arrival": "16:00",
+      "arrival": "13:00",
       "departure": "20:00",
-      "preferred": "equip",
+      "preferred": "",
       "breaks": []
     },
     {
@@ -902,6 +1638,6 @@
   "publication": {
     "type": "airtrail",
     "date": "2026-12-04",
-    "publishedAt": "2026-12-03T21:10:21.204Z"
+    "publishedAt": "2026-12-03T21:22:49.491Z"
   }
 }
