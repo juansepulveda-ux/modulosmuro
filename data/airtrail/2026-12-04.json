@@ -1,0 +1,907 @@
+{
+  "sourceRoster": {
+    "date": "2026-12-04",
+    "revision": 1,
+    "baseRevision": "aebb2a5c5e1191b771a1d0f683fd7c3c652d26bc",
+    "importedAt": "2026-12-03T21:08:16.869Z"
+  },
+  "version": 12,
+  "type": "airtrail-tirolesa",
+  "createdAt": "2026-12-03T21:09:18.140Z",
+  "date": "2026-12-04",
+  "config": {
+    "dayStart": "10:00",
+    "dayEnd": "20:00",
+    "firstStart": "16:00",
+    "interval": 60,
+    "intervals": [
+      {
+        "start": "10:00",
+        "end": "13:00",
+        "interval": 60
+      },
+      {
+        "start": "14:00",
+        "end": "20:00",
+        "interval": 30
+      }
+    ],
+    "equipDuration": 20,
+    "launchDuration": 20,
+    "gridMinutes": 10,
+    "poleTransferMinutes": 10,
+    "breaks": []
+  },
+  "staff": [
+    {
+      "id": "p_xiagwrd",
+      "name": "James Almuna",
+      "nick": "James",
+      "arrival": "16:00",
+      "departure": "20:00",
+      "preferred": "launch",
+      "skills": {
+        "brake": false,
+        "launch": true,
+        "equip": false,
+        "poles": false
+      },
+      "idx": 0,
+      "arrivalMin": 960,
+      "departureMin": 1200
+    },
+    {
+      "id": "p_042384cc-7bf8-49a2-a899-ff73f4c10c75",
+      "name": "Daniela Gutiérrez",
+      "nick": "Dani",
+      "arrival": "16:00",
+      "departure": "20:00",
+      "preferred": "equip",
+      "skills": {
+        "brake": false,
+        "launch": false,
+        "equip": true,
+        "poles": false
+      },
+      "idx": 1,
+      "arrivalMin": 960,
+      "departureMin": 1200
+    },
+    {
+      "id": "p_122a72a9-2934-457a-9527-5ab668bd24c8",
+      "name": "Alexis Galaz",
+      "nick": "Alexis",
+      "arrival": "10:00",
+      "departure": "17:00",
+      "preferred": "launch",
+      "skills": {
+        "brake": true,
+        "launch": true,
+        "equip": true,
+        "poles": true
+      },
+      "idx": 2,
+      "arrivalMin": 600,
+      "departureMin": 1020
+    }
+  ],
+  "modules": [
+    {
+      "id": 1,
+      "start": 960,
+      "equipStart": 960,
+      "equipEnd": 980,
+      "launchStart": 980,
+      "end": 1000,
+      "assign": {
+        "equipMain": [
+          {
+            "moduleId": 1,
+            "role": "equipMain",
+            "label": "Equipamiento",
+            "skill": "equip",
+            "baseStart": 960,
+            "start": 960,
+            "end": 980,
+            "assigned": 1,
+            "order": 3
+          }
+        ],
+        "brakeMain": [
+          {
+            "moduleId": 1,
+            "role": "brakeMain",
+            "label": "Freno",
+            "skill": "brake",
+            "baseStart": 980,
+            "start": 980,
+            "end": 1000,
+            "assigned": 2,
+            "order": 1
+          }
+        ],
+        "launchMain": [
+          {
+            "moduleId": 1,
+            "role": "launchMain",
+            "label": "Lanzamiento",
+            "skill": "launch",
+            "baseStart": 980,
+            "start": 980,
+            "end": 1000,
+            "assigned": 0,
+            "order": 2
+          }
+        ]
+      },
+      "intervalSegment": {
+        "start": 840,
+        "end": 1200,
+        "interval": 30
+      },
+      "activeStaff": 3
+    }
+  ],
+  "tasks": [
+    {
+      "moduleId": 1,
+      "role": "equipMain",
+      "label": "Equipamiento",
+      "skill": "equip",
+      "baseStart": 960,
+      "start": 960,
+      "end": 980,
+      "assigned": 1,
+      "order": 3
+    },
+    {
+      "moduleId": 1,
+      "role": "brakeMain",
+      "label": "Freno",
+      "skill": "brake",
+      "baseStart": 980,
+      "start": 980,
+      "end": 1000,
+      "assigned": 2,
+      "order": 1
+    },
+    {
+      "moduleId": 1,
+      "role": "launchMain",
+      "label": "Lanzamiento",
+      "skill": "launch",
+      "baseStart": 980,
+      "start": 980,
+      "end": 1000,
+      "assigned": 0,
+      "order": 2
+    }
+  ],
+  "timeline": [
+    {
+      "start": 600,
+      "end": 610,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 610,
+      "end": 620,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 620,
+      "end": 630,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 630,
+      "end": 640,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 640,
+      "end": 650,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 650,
+      "end": 660,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 660,
+      "end": 670,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 670,
+      "end": 680,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 680,
+      "end": 690,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 690,
+      "end": 700,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 700,
+      "end": 710,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 710,
+      "end": 720,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 720,
+      "end": 730,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 730,
+      "end": 740,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 740,
+      "end": 750,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 750,
+      "end": 760,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 760,
+      "end": 770,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 770,
+      "end": 780,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 780,
+      "end": 790,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 790,
+      "end": 800,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 800,
+      "end": 810,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 810,
+      "end": 820,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 820,
+      "end": 830,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 830,
+      "end": 840,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 840,
+      "end": 850,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 850,
+      "end": 860,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 860,
+      "end": 870,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 870,
+      "end": 880,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 880,
+      "end": 890,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 890,
+      "end": 900,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 900,
+      "end": 910,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 910,
+      "end": 920,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 920,
+      "end": 930,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 930,
+      "end": 940,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 940,
+      "end": 950,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 950,
+      "end": 960,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 960,
+      "end": 970,
+      "cells": {
+        "0": null,
+        "1": {
+          "moduleId": 1,
+          "role": "equipMain",
+          "label": "Equipamiento",
+          "skill": "equip",
+          "baseStart": 960,
+          "start": 960,
+          "end": 980,
+          "assigned": 1,
+          "order": 3
+        },
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 970,
+      "end": 980,
+      "cells": {
+        "0": null,
+        "1": {
+          "moduleId": 1,
+          "role": "equipMain",
+          "label": "Equipamiento",
+          "skill": "equip",
+          "baseStart": 960,
+          "start": 960,
+          "end": 980,
+          "assigned": 1,
+          "order": 3
+        },
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 980,
+      "end": 990,
+      "cells": {
+        "0": {
+          "moduleId": 1,
+          "role": "launchMain",
+          "label": "Lanzamiento",
+          "skill": "launch",
+          "baseStart": 980,
+          "start": 980,
+          "end": 1000,
+          "assigned": 0,
+          "order": 2
+        },
+        "1": null,
+        "2": {
+          "moduleId": 1,
+          "role": "brakeMain",
+          "label": "Freno",
+          "skill": "brake",
+          "baseStart": 980,
+          "start": 980,
+          "end": 1000,
+          "assigned": 2,
+          "order": 1
+        }
+      },
+      "break": false
+    },
+    {
+      "start": 990,
+      "end": 1000,
+      "cells": {
+        "0": {
+          "moduleId": 1,
+          "role": "launchMain",
+          "label": "Lanzamiento",
+          "skill": "launch",
+          "baseStart": 980,
+          "start": 980,
+          "end": 1000,
+          "assigned": 0,
+          "order": 2
+        },
+        "1": null,
+        "2": {
+          "moduleId": 1,
+          "role": "brakeMain",
+          "label": "Freno",
+          "skill": "brake",
+          "baseStart": 980,
+          "start": 980,
+          "end": 1000,
+          "assigned": 2,
+          "order": 1
+        }
+      },
+      "break": false
+    },
+    {
+      "start": 1000,
+      "end": 1010,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 1010,
+      "end": 1020,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 1020,
+      "end": 1030,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 1030,
+      "end": 1040,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 1040,
+      "end": 1050,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 1050,
+      "end": 1060,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 1060,
+      "end": 1070,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 1070,
+      "end": 1080,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 1080,
+      "end": 1090,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 1090,
+      "end": 1100,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 1100,
+      "end": 1110,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 1110,
+      "end": 1120,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 1120,
+      "end": 1130,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 1130,
+      "end": 1140,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 1140,
+      "end": 1150,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 1150,
+      "end": 1160,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 1160,
+      "end": 1170,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 1170,
+      "end": 1180,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 1180,
+      "end": 1190,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    },
+    {
+      "start": 1190,
+      "end": 1200,
+      "cells": {
+        "0": null,
+        "1": null,
+        "2": null
+      },
+      "break": false
+    }
+  ],
+  "warnings": [
+    "Inicio 10:00 omitido: no se puede completar Equipamiento + Freno + Lanzamiento respetando horarios, breaks y competencias.",
+    "Inicio 11:00 omitido: no se puede completar Equipamiento + Freno + Lanzamiento respetando horarios, breaks y competencias.",
+    "Inicio 12:00 omitido: no se puede completar Equipamiento + Freno + Lanzamiento respetando horarios, breaks y competencias.",
+    "Inicio 14:00 omitido: no se puede completar Equipamiento + Freno + Lanzamiento respetando horarios, breaks y competencias.",
+    "Inicio 14:30 omitido: no se puede completar Equipamiento + Freno + Lanzamiento respetando horarios, breaks y competencias.",
+    "Inicio 15:00 omitido: no se puede completar Equipamiento + Freno + Lanzamiento respetando horarios, breaks y competencias.",
+    "Inicio 15:30 omitido: no se puede completar Equipamiento + Freno + Lanzamiento respetando horarios, breaks y competencias.",
+    "Inicio 16:30 omitido: no se puede completar Equipamiento + Freno + Lanzamiento respetando horarios, breaks y competencias.",
+    "Inicio 17:00 omitido: no se puede completar Equipamiento + Freno + Lanzamiento respetando horarios, breaks y competencias.",
+    "Inicio 17:30 omitido: no se puede completar Equipamiento + Freno + Lanzamiento respetando horarios, breaks y competencias.",
+    "Inicio 18:00 omitido: no se puede completar Equipamiento + Freno + Lanzamiento respetando horarios, breaks y competencias.",
+    "Inicio 18:30 omitido: no se puede completar Equipamiento + Freno + Lanzamiento respetando horarios, breaks y competencias.",
+    "Inicio 19:00 omitido: no se puede completar Equipamiento + Freno + Lanzamiento respetando horarios, breaks y competencias."
+  ],
+  "missingRequired": 0,
+  "missingOptional": 0,
+  "skippedModules": 13,
+  "breakAudit": [
+    {
+      "idx": 0,
+      "nick": "James",
+      "arrival": "16:00",
+      "departure": "20:00",
+      "preferred": "launch",
+      "breaks": []
+    },
+    {
+      "idx": 1,
+      "nick": "Dani",
+      "arrival": "16:00",
+      "departure": "20:00",
+      "preferred": "equip",
+      "breaks": []
+    },
+    {
+      "idx": 2,
+      "nick": "Alexis",
+      "arrival": "10:00",
+      "departure": "17:00",
+      "preferred": "launch",
+      "breaks": []
+    }
+  ],
+  "groupInfo": {
+    "equip": [
+      1
+    ],
+    "tower": [
+      0,
+      2
+    ],
+    "poles": null,
+    "polesAll": [],
+    "homeGroup": {
+      "0": "tower",
+      "1": "equip",
+      "2": "tower"
+    }
+  },
+  "publication": {
+    "type": "airtrail",
+    "date": "2026-12-04",
+    "publishedAt": "2026-12-03T21:10:21.204Z"
+  }
+}
