@@ -9,4 +9,10 @@
 <div class="table-scroll sales-table-wrap"><table class="sales-table"><caption class="sr-only">Reservas del día ordenadas por hora de creación</caption><thead id="salesHead"></thead><tbody id="salesRows"></tbody></table></div><p id="lastUpdate" class="hint"></p>
 </main>
 <dialog id="saleDialog"><div class="dialoghead"><div><div class="eyebrow">Detalle para venta</div><h2 id="saleTitle">Reserva</h2></div><button type="button" id="closeSale" class="secondary small">Cerrar</button></div><div class="content"><div id="saleNotice" class="notice" role="status"></div><div id="saleDetail"></div></div></dialog>
+<dialog id="changeDialog" aria-labelledby="changeTitle"><div class="dialoghead"><div><div class="eyebrow">Actividades y horarios</div><h2 id="changeTitle">Editar reserva</h2></div><button type="button" id="closeChanges" class="secondary small">Cerrar</button></div>
+<div class="content"><p>Elige un horario por módulo. Si Airtrail y Tirolesa se harán juntos, selecciona la combinación en la misma línea.</p>
+<div id="lockedChanges"></div><fieldset class="schedule-fields" id="changeFields"><div id="changeRows"></div><button type="button" class="secondary" id="addChangeLine">Agregar actividad</button>
+<label class="check" id="changeAge" hidden><input type="checkbox" id="changeAgeCheck"><span id="changeAgeText"></span></label></fieldset>
+<section id="changeReview" class="schedule-review" hidden></section><div id="changeMessage" class="notice" role="status"></div>
+<div class="schedule-actions"><button type="button" id="reviewChanges">Revisar nuevo total</button><button type="button" id="storeChanges" hidden>Guardar cambios de la reserva</button></div></div></dialog>
 <script type="module" src="/assets/reservas.js"></script></body></html>

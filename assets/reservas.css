@@ -2,3 +2,13 @@
 @media(max-width:700px){.sales-table thead{display:none}.sales-table,.sales-table tbody,.sales-table tr,.sales-table td{display:block;width:100%}.sales-table tr{padding:10px 12px;border-bottom:2px solid #cad7df}.sales-table td{padding:6px 4px;border:0!important;display:flex;gap:12px;justify-content:space-between;align-items:flex-start}.sales-table td:before{content:attr(data-label);font-size:14px;color:#506575;min-width:95px;flex-shrink:0}.sales-table td>div{text-align:right;overflow-wrap:anywhere;min-width:0}.sales-table td:last-child:before{display:none}.sales-table td:last-child button{width:100%}.sale-contact{grid-template-columns:1fr}.sale-total{padding:16px}.sale-total strong{font-size:27px}.sale-lines{font-size:14px}.sale-lines th,.sale-lines td{padding:9px 6px}.sale-lines .product-code{font-size:16px}.sale-lines .quantity{font-size:20px}.sale-lines .unit-price{display:none}.product-editor{padding:12px}.payment-form .check{align-items:flex-start}.sales-summary{grid-template-columns:1fr 1fr}}
 
 .toolbar .field:has(#sort){flex-basis:215px}
+
+#changeDialog {width:min(680px,96vw);max-height:90vh;overflow:auto}
+#changeDialog [hidden]{display:none!important}
+.schedule-fields{border:0;padding:0;margin:0;min-width:0}
+.schedule-line{display:grid;grid-template-columns:1fr 1.4fr auto;align-items:end;gap:.6rem;margin:.75rem 0;padding:.8rem;border:1px solid var(--line);border-radius:.6rem}
+.schedule-line legend{font-weight:650;padding:0 .3rem}
+.schedule-line .field{min-width:0;margin:0}
+.schedule-actions{display:flex;flex-wrap:wrap;gap:.65rem;margin:.8rem 0}
+.schedule-review{margin-top:1rem;padding:.8rem 1rem;border-left:4px solid #24644d;background:#f2f7f4}
+@media(max-width:560px){.schedule-line{grid-template-columns:1fr}.schedule-line button{justify-self:start}}

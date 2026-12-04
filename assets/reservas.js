@@ -1,3 +1,4 @@
+import {openReservationChanges} from './reservation-changes.js';
 import {$,api,escape as esc,time,labels,today,localTimestamp,notice} from './common.js';
 const user=await Session.ready;if(!user)throw Error('Inicia sesión');
 const money=n=>n===null||n===undefined?'Por revisar':new Intl.NumberFormat('es-CL',{style:'currency',currency:'CLP',maximumFractionDigits:0}).format(n);
@@ -38,6 +39,7 @@ function showSale(key){
  const row=data?.rows.find(r=>r.key===key);if(!row)return;opened=structuredClone(row);openedStale=false;notice('','', 'saleNotice');$('saleTitle').textContent=row.contact?.name||row.registrations[0]?.name||'Reserva';
  const pending=['pending','partial'].includes(row.status),contact=row.contact;
  $('saleDetail').innerHTML=`<span class="sales-badge ${row.status}">${names[row.status]}</span><p class="reserve-ref">${esc(row.reference)}</p><p class="hint">Día de actividad: ${esc(data.date)} · Reserva inicial: ${dateText(row.createdAt)} ${stamp(row.createdAt)} (Chile)</p>
+ ${row.registrations.some(p=>p.canAdjust)?`<h3>Editar reserva</h3><div class="schedule-actions">${row.registrations.filter(p=>p.canAdjust).map(p=>`<button class="secondary" data-adjust="${esc(p.id)}">Cambiar actividades y horarios · ${esc(p.name)}${row.orders.length>1?' · '+esc(p.editOrderRef):''}</button>`).join('')}</div>`:''}
  ${data.canPay&&row.clubEnabled?`<p class="sale-warning"><strong>${row.quote.activates?'Esta compra activa tu membresía':row.club?.active?'Membresía activa':row.club?'Membresía inactiva':'Sin familia vinculada'}</strong>${row.club?' · Acumulado previo '+money(row.club.base):''}${row.club?.pending?' · Hay pagos por revisar':''}</p>`:''}
  <h3>${esc(row.contactRole)}</h3>${contact?`<div class="sale-contact">${[['Nombre',contact.name],['RUT',contact.rut],['Teléfono',contact.phone],['Correo',contact.email]].map(([label,value])=>`<div><span>${label}</span><strong>${esc(value||'Sin dato')}</strong></div>`).join('')}</div>`:'<p class="sale-warning">Esta inscripción no tiene datos familiares vinculados. Confirma el apoderado con el cliente; no se han unido personas por coincidencia de nombre.</p>'}
  ${row.orders.length>1?`<p>Reservas del día: ${row.orders.map(o=>`${esc(o.reference)} (${stamp(o.createdAt)})`).join(' · ')}</p>`:''}
@@ -47,6 +49,15 @@ function showSale(key){
  <h3>Participantes y horarios</h3>${row.registrations.map(p=>`<div class="sale-person"><strong>${esc(p.name)}</strong> · ${p.age??'—'} años<p>${p.activities.map(a=>esc(labels[a]||a)).join(' + ')} · <strong>${time(Number(p.moduleKey.split(':')[1]))}</strong></p><span class="sales-badge ${!p.active?'cancelled':p.paid?'paid':'pending'}">${!p.active?'Anulada':p.paid?'Pagado':p.unknownPayment?'Sin registro de pago':'Pendiente de pago'}</span>${!p.active&&p.paid?'<span class="sales-badge paid">Pago registrado</span>':''}<p class="hint">Reserva: ${stamp(p.createdAt)}${p.paymentAt?' · Pago: '+stamp(p.paymentAt):''} · ${p.checkinAt?'Check-in: '+stamp(p.checkinAt):'Sin check-in'}${p.cancellation?' · '+esc(p.cancellation.description||'Cancelada'):''}</p></div>`).join('')}
  ${row.payments.length?`<h3>Pagos registrados desde esta tabla</h3>${row.payments.map(p=>`<details class="payment-history"><summary>${dateText(p.at)} ${stamp(p.at)} · ${p.documentedTotal===null?'Monto pagado sin respaldo':money(p.documentedTotal)} · ${esc(p.by)}</summary><p>Base ${money(p.quote.base??p.quote.total)} · Descuento ${money(p.quote.discount??0)} · Pagado ${p.documentedTotal===null?'Sin dato':money(p.documentedTotal)}</p><p>Referencia de venta: ${esc(p.externalReference||'No indicada')}</p>${!p.current?'<p class="sale-warning">Hay inscripciones que cambiaron de estado después de este registro. Este detalle conserva el cobro original; no acredita una devolución.</p>':''}${linesHtml(p.quote)}</details>`).join('')}`:''}
 `;
+ for(const b of $('saleDetail').querySelectorAll('[data-adjust]'))b.onclick=()=>{
+   if(paying)return;
+   openReservationChanges({anchorId:b.dataset.adjust,date:data.date,onSaved:async()=>{
+    opened=null;fresh=false;openedStale=true;
+    const oldButton=$('confirmSale');if(oldButton)oldButton.disabled=true;
+    await load();if(fresh){showSale(key);notice('Reserva actualizada. Revisa el total pendiente antes de cobrar.',false,'saleNotice');}
+    else notice('Reserva guardada. Actualiza la tabla para consultar el nuevo total.',true,'saleNotice');
+   }});
+ };
  const form=$('paymentForm');if(form)form.onsubmit=async e=>{e.preventDefault();if(paying||!fresh||openedStale)return;const snapshot=opened;paying=true;$('confirmSale').disabled=true;try{await api('/api/inscripciones',{action:'sale-payment',date:data.date,groupKey:snapshot.key,quoteToken:snapshot.quoteToken,externalReference:$('externalReference').value});$('saleDialog').close();opened=null;await load();showSale(snapshot.key);notice('Pago registrado. Los participantes quedaron marcados como pagados.',false,'saleNotice');}catch(err){openedStale=true;notice(err.message+' Cierra y vuelve a abrir el detalle antes de reintentar.',true,'saleNotice');}finally{paying=false;const button=$('confirmSale');if(button)button.disabled=!fresh||openedStale;}};
  if(!$('saleDialog').open)$('saleDialog').showModal();
 }
